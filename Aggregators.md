@@ -35,7 +35,7 @@ var countUnique = function(fieldArray) {
       uniq: [],
       push: function(row) {
         var _ref;
-        if (_ref = row[field], __indexOf.call(this.uniq, _ref) < 0) {
+        if (_ref = row[field], __indexOf.call(this.uniq, _ref) &lt; 0) {
           this.uniq.push(row[field]);
         }
       },
