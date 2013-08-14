@@ -1,4 +1,3 @@
-
 ## `aggregator` parameter to `pivot()`
 
 The `aggregator` parameter of the `pivot()` function defines what will end up in the cells of the pivot table. It needs to be a function with no paramaters, which gets called once per cell in the pivot table and returns an object with the following keys:
@@ -46,6 +45,7 @@ var countUnique = function(fieldArray) {
     };
   };
 }
+
 </pre>
 
 ##Writing your own aggregators
