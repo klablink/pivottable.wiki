@@ -1,0 +1,15 @@
+The `renderer` parameter to the `pivot()` function defines what the user will actually see. It takes as a parameter a `PivotData` object and returns a `jQuery` object which `pivot()` will inject into the DOM at the right place.
+
+The `renderers` parameter to the `pivotUI()` function is a dictionary of such functions.
+
+The renderer mechanism is fairly generic, so it should be possible to write some fairly interesting renderers in a variety of frameworks. PivotTable.js ships with a Table renderer that has some neat extensions for visualization such as Heatmaps and Table Barcharts, as well as a renderer which leverages Google Charts.
+
+## The `PivotData` object
+
+The `PivotData` object, which is passed into the renderer function, is the data model for PivotTable.js. It essentially wraps a tree of aggregator objects and provides some accessors to list all the `rowKey` and `colKey` values in the tree, and some other information useful to generate views of data:
+
+* `getAggregator(rowKey, colKey)`: returns the aggregator object at that point in the tree. Passing in the empty arrary `[]` for either or both parameter will return a total aggregator: row totals by passing in `[]` for `colKey`, column totals by passing in `[]` for `rowKey` and an overall total by passing in `[]` for both parameters.
+* `getColKeys()`, `getRowKeys()`: return arrays of values that can be passed into `getAggregator()` above. These values are arrays of field-values from the underlying data set, so these functions return arrays of arrays of strings.
+* `colVars`, `rowVars`: these are arrays of field-names from the underlying data set which define the `PivotData` structure, i.e. the values that were passed into `pivot()` as `options.cols` and `options.rows`
+
+Once a renderer has queried out an aggregator object, it can get the value by calling `value()`. See the definition of [[Aggregators]] for more information.
