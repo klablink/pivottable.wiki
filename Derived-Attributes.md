@@ -1,10 +1,10 @@
-The `derivedAttributes` parameter to both `pivot()` and `pivotUI()` can be used to add new fields or attributes to the original data set, derived from the existing ones. This can be useful to make the data more pivot-friendly. This parameter should be a dictionary of functions: the keys are the names of the new attributes, and the functions take an existing row and return the value of the new attribute.
+The `derivedAttributes` parameter to both `pivot()` and `pivotUI()` can be used to add new attributes to the original data set, derived from the existing ones. This can be useful to make the data more pivot-friendly. This parameter should be a dictionary of functions: the keys are the names of the new attributes, and the functions take an existing record and return the value of the new attribute.
 
-Here is the source for a very simple deriver, which will look for an existing field called `Age` and return the decade that age belongs to:
+Here is the source for a very simple deriver, which will look for an existing attribute called `Age` and return the decade that age belongs to:
 
 <pre>
-var ageBinDeriver = function(row) {
-  return row.Age - row.Age % 10;
+var ageBinDeriver = function(record) {
+  return record.Age - record.Age % 10;
 }
 </pre>
 
@@ -17,7 +17,7 @@ var ageBinDeriver = $.pivotUtilities.derivers.bin("Age", 10);
 Another frequently-encountered use-case is to bin date or date-time values by day, hour, minute, week, month etc, so PivotTable.js provides a helper for that too:
 
 <pre>
-var monthAndDayDeriver = $.pivotUtilities.derivers.dateFormat("Name of Field", "%m/%d")
+var monthAndDayDeriver = $.pivotUtilities.derivers.dateFormat("Name of Attribute", "%m/%d")
 </pre>
 
 The second parameter interpolates as follows:

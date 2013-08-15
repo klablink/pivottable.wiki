@@ -9,7 +9,7 @@ The renderer mechanism is fairly generic, so it should be possible to write some
 The `PivotData` object, which is passed into the renderer function, is the data model for PivotTable.js. It essentially wraps a tree of aggregator objects and provides some accessors to list all the `rowKey` and `colKey` values in the tree, and some other information useful to generate views of data:
 
 * `getAggregator(rowKey, colKey)`: returns the aggregator object at that point in the tree. Passing in the empty arrary `[]` for either or both parameter will return a total aggregator: row totals by passing in `[]` for `colKey`, column totals by passing in `[]` for `rowKey` and an overall total by passing in `[]` for both parameters.
-* `getColKeys()`, `getRowKeys()`: return arrays of values that can be passed into `getAggregator()` above. These values are arrays of field-values from the underlying data set, so these functions return arrays of arrays of strings.
-* `colVars`, `rowVars`: these are arrays of field-names from the underlying data set which define the `PivotData` structure, i.e. the values that were passed into `pivot()` as `options.cols` and `options.rows`
+* `getColKeys()`, `getRowKeys()`: return arrays of values that can be passed into `getAggregator()` above. These values are arrays of attribute-values from the underlying data set, so these functions return arrays of arrays of strings.
+* `colVars`, `rowVars`: these are arrays of attribute-names from the underlying data set which define the `PivotData` structure, i.e. the values that were passed into `pivot()` as `options.cols` and `options.rows`
 
 Once a renderer has queried out an aggregator object, it can get the value by calling `value()`. See the definition of [[Aggregators]] for more information.

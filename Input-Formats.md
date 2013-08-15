@@ -1,15 +1,19 @@
+The input data is a set of **records** with **attributes** rather than rows with columns, as the pivot table output has rows and columns and having separate nomenclature keeps things from getting confusing.
+
 ###Arrays of objects
+
+One object per record, the object's keys are the attribute names.
 
 	<script>
 		var input = [
 			{
-				"key1": "value1_key1",
-				"key2": "value1_key2",
+				"attr1": "value1_attr1",
+				"attr2": "value1_attr2",
 				//...
 			},
 			{
-				"key1": "value2_key1",
-				"key2": "value2_key2",
+				"attr1": "value2_attr1",
+				"attr2": "value2_attr2",
 				//...
 			},
 			//...
@@ -18,27 +22,31 @@
 
 ###Arrays of arrays
 
+One sub-array per record, the first sub-array contains the attribute names.
+
 	<script>
 		var input = [
-			["key1", "key2"],
-			["value1_key1", "value1_key2"],
-			["value2_key1", "value2_key2"],
+			["attr1", "attr2"],
+			["value1_attr1", "value1_attr2"],
+			["value2_attr1", "value2_attr2"],
 			//...
 		];
 	</script>
 
 ###Functions that call back
 
+The function will be called with a callback that takes two parameters: attribute name and value.
+
 	<script>
 		var input = function(callback) {
 			callback({
-				"key1": "value1_key1",
-				"key2": "value1_key2",
+				"attr1": "value1_attr1",
+				"attr2": "value1_attr2",
 				//...
 			});
 			callback({
-				"key1": "value2_key1",
-				"key2": "value2_key2",
+				"attr1": "value2_attr1",
+				"attr2": "value2_attr2",
 				//...
 			};
 			//...
@@ -47,6 +55,8 @@
 
 ###jQuery References to Simple Tables
 
+If there exists in the DOM a table with a `thead` and `tbody` then a jQuery reference to that table will be accepted as input. Attribute names are assumed to be in `th` elements in `thead` and values are assumed to be in `td` elements in `tbody`.
+
 	<script>
 		var input = $("#input");
 	</script>
@@ -54,19 +64,19 @@
 	<table id="input">
 		<thead>
 			<tr>
-				<th>key1</th>
-				<th>key2</th>
+				<th>attr1</th>
+				<th>attr2</th>
 				<!-- etc... -->
 			</tr>
 		</thead>
 		<tbody>
 			<tr>
-				<td>value1_key1</td>
-				<td>value1_key2</td>
+				<td>value1_attr1</td>
+				<td>value1_attr2</td>
 			</tr>
 			<tr>
-				<td>value2_key1</td>
-				<td>value2_key2</td>
+				<td>value2_attr1</td>
+				<td>value2_attr2</td>
 			</tr>
 				<!-- etc... -->
 		</tbody>
