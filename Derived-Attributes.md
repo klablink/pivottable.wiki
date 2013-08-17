@@ -8,6 +8,10 @@ var ageBinDeriver = function(record) {
 }
 </pre>
 
+##Built-in derivers
+
+Some built-in deriver generators are available under `$.pivotUtilities.derivers`
+
 As it happens, 'binning' high-cardinality attributes like age into lower-cardinality buckets is a pretty frequent use-case, so PivotTable.js actually provides a helper to do the above:
 
 <pre>
