@@ -48,10 +48,6 @@ var countUnique = function(attributeArray) {
 
 </pre>
 
-##Built-in aggregators
-
-Some built-in aggregator generators are available under `$.pivotUtilities.aggregators`
-
 ##Writing your own aggregators
 
 If you are using PivotTable.js in a context where you already know the attribute-names in the data, as well as the types of cell-values your users will want to see (i.e. you are writing a reporting system) then you can create your own aggregation functions so that users will not have to drag attributes into the aggregator-function box in the UI.
@@ -80,7 +76,11 @@ var successRate = function() {
 };
 </pre>
 
-As it happens, calculating this sort of rate is pretty common, so PivotTable.js already includes a `sumOverSum` aggregator that you can wrap for this purpose, like this:
+##Built-in aggregators
+
+Some built-in aggregator generators are available under `$.pivotUtilities.aggregators`
+
+As it happens, calculating the sort of rate above is pretty common, so PivotTable.js already includes a `sumOverSum` aggregator generator that you can wrap for this purpose, like this:
 
 <pre>
 var sumOverSum = $.pivotUtilities.aggregators.sumOverSum;
