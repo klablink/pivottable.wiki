@@ -4,6 +4,11 @@ The `renderers` parameter to the `pivotUI()` function is a dictionary of such fu
 
 The renderer mechanism is fairly generic, so it should be possible to write some fairly interesting renderers in a variety of frameworks. PivotTable.js ships with a Table renderer that has some neat extensions for visualization such as Heatmaps and Table Barcharts, as well as a renderer which leverages Google Charts.
 
+
+##Built-in renderers
+
+Some built-in renderers are available under `$.pivotUtilities.renderers`
+
 ## The `PivotData` object
 
 The `PivotData` object, which is passed into the renderer function, is the data model for PivotTable.js. It essentially wraps a tree of aggregator objects and provides some accessors to list all the `rowKey` and `colKey` values in the tree, and some other information useful to generate views of data:
