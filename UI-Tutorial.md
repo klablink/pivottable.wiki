@@ -1,5 +1,7 @@
 ###Initial state of UI with Canadian MP's dataset
 
+You can follow along with these instructions at the [demo page](http://nicolaskruchten.github.io/pivottable/examples/mps.html)
+
 ![image](http://nicolaskruchten.github.io/pivottable/images/whats_what.png)
 
 ###Drag'n'Drop...
