@@ -1,1 +1,1 @@
-In addition to the built-in table, heatmap and table-barchart [renderers], PivotTable.js ships with optional support for Google Chart renderers.
+In addition to the built-in table, heatmap and table-barchart [[renderers]], PivotTable.js ships with optional support for Google Chart renderers.
