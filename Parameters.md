@@ -1,6 +1,5 @@
-###Parameters
 
-####`pivot(input [,options])`
+##`pivot(input [,options])`
 
 `pivot` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
 
@@ -16,7 +15,7 @@
 * `filter`: function called on each record, returns `false` if the record is to be excluded from the output, defaults to returning true
 
 
-####`pivotUI(input [,options [,overwrite]])`
+##`pivotUI(input [,options [,overwrite]])`
 
 `pivotUI` will essentiall draw a UI and then call `pivot`. It will call `pivot` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
 
