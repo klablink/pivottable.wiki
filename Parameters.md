@@ -1,3 +1,38 @@
+There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()`, both implemented as jQuery plugins, as well as a bunch of helpers and templates.
+
+Despite the fact that this is described as a Javascript library, it's actually written in [CoffeeScript](http://coffeescript.org). You can compile `pivot.coffee` into `pivot.js` with `coffee -c pivot.coffee` or you can use the precompiled JS file from the `examples` directory.
+
+Once you've loaded jQuery and pivot.js, this code ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple.html)):
+
+	$("#output").pivot(
+	    [
+	        {color: "blue", shape: "circle"},
+	        {color: "red", shape: "triangle"}
+	    ],
+	    {
+	        rows: ["color"],
+	        cols: ["shape"]
+	    }
+	);
+
+appends this table to `$("#output")` (the default, *overridable* behaviour is to populate the table cells with counts):
+
+![image](http://nicolaskruchten.github.io/pivottable/images/simple.png)
+
+A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)):
+
+	$("#output").pivotUI(
+	    [
+	        {color: "blue", shape: "circle"},
+	        {color: "red", shape: "triangle"}
+	    ],
+	    {
+	        rows: ["color"],
+	        cols: ["shape"]
+	    }
+	);
+
+![image](http://nicolaskruchten.github.io/pivottable/images/simple_ui.png)
 
 ##`pivot(input [,options])`
 
