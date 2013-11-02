@@ -1,11 +1,13 @@
 ## `aggregator` parameter to `pivot()`
 
-The `aggregator` parameter of the `pivot()` function defines what will end up in the cells of the pivot table. It needs to be a function with no paramaters, which gets called once per cell in the pivot table and returns an object with the following keys:
+The `aggregator` parameter of the `pivot()` function defines what will end up in the cells of the pivot table. It needs to be a function which gets called once per cell in the pivot table and returns an object with the following keys:
 
 * **push**: a function which takes a record from the input, this function is called once per record which matches the cell
 * **value**: a function which returns the value to be stored in the cell
 * **format**: a function which takes a value and returns a formatted string representation
 * **label**: a string which can be used as a label for this aggregator
+
+Aggregator functions receive 3 parameters: a `PivotData` object, a `rowKey` and a `colKey`. The key parameters define where in the table this aggregator is located, and the reference to the `PivotData` object allows cell values to depend upon each other. This is mostly useful for accessing row/col/overall 'total' values for normalization.
 
 Here is an example aggregator "count", which will just return the number of records which match the cell:
 
@@ -99,3 +101,4 @@ The full list of built-in aggregators available are:
 * `average([x])`: returns the mean of the values of attribute x
 * `sumOverSum([x, y])`: returns the sum of attribute x over the sum of attribute y
 * `ub80([x, y])`, `lb80([x, y])`: returns the upper or lower bound of the 80% binomial confidence interval of the sum of attribute x over the sum of attribute y, assuming that y represents Bernouilli trials and x represents successes
+* `sumAsFractionOfTotal([x])`, `sumAsFractionOfRow([x])`, `sumAsFractionOfCol([x])`, `countAsFractionOfTotal()` etc...: returns the sum of the values of attribute x (or the record count) as a percentage of the overall/row/column total 
