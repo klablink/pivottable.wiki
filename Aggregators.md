@@ -91,11 +91,11 @@ Note that if you wanted to use the `successRate` defined above as a `aggregator`
 
 The full list of built-in aggregators available are:
 
-* count(): returns a count of records
-* countUnique([x]): counts unique values of the attribute x
-* listUnique([x]): returns comma-separated list of unique values of attribute x
-* sum([x]): returns the sum of the values of attribute x
-* intSum([x]): returns the sum of the values of attribute x, without the portion after the decimal point
-* average([x]): returns the mean of the values of attribute x
-* sumOverSum([x, y]): returns the sum of attribute x over the sum of attribute y
-* ub80([x, y]), lb80([x, y]): returns the upper or lower bound of the 80% binomial confidence interval of the sum of attribute x over the sum of attribute y, assuming that y represents Bernouilli trials and x represents successes
+* `count()`: returns a count of records
+* `countUnique([x])`: counts unique values of the attribute x
+* `listUnique([x])`: returns comma-separated list of unique values of attribute x
+* `sum([x])`: returns the sum of the values of attribute x
+* `intSum([x])`: returns the sum of the values of attribute x, without the portion after the decimal point
+* `average([x])`: returns the mean of the values of attribute x
+* `sumOverSum([x, y])`: returns the sum of attribute x over the sum of attribute y
+* `ub80([x, y])`, `lb80([x, y])`: returns the upper or lower bound of the 80% binomial confidence interval of the sum of attribute x over the sum of attribute y, assuming that y represents Bernouilli trials and x represents successes
