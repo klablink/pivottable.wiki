@@ -7,12 +7,12 @@ The `aggregator` parameter of the `pivot()` function defines what will end up in
 * **format**: a function which takes a value and returns a formatted string representation
 * **label**: a string which can be used as a label for this aggregator
 
-Aggregator functions receive 3 parameters: a `PivotData` object, a `rowKey` and a `colKey`. The key parameters define where in the table this aggregator is located, and the reference to the `PivotData` object allows cell values to depend upon each other (a `null` value for either or both indicates a total cell). See the [[Renderers]] documentation for a description of the `PivotData` object. These parameters are useful for accessing row/col/overall 'total' values for normalization. See the `fractionOf` aggregatorTemplate in the source for an example of how to do this.
+Aggregator functions receive 3 parameters: a `PivotData` object, a `rowKey` and a `colKey`. The key parameters define where in the table this aggregator is located, and the reference to the `PivotData` object allows cell values to depend upon each other. Your can also use the `rowKey` and `colKey` parameters to determine if you are in a total cell (`null` for `rowKey` means you are in a column total cell, `null` for `colKey` means you are in a row total cell, and `null` for both means you are in the grand total cell). See the [[Renderers]] documentation for a description of the `PivotData` object. These parameters are useful for accessing row/col/overall 'total' values for normalization. See the `fractionOf` aggregatorTemplate in the source for an example of how to do this.
 
 Here is an example aggregator "count", which will just return the number of records which match the cell:
 
 <pre>
-var count = function() {
+var count = function(data, rowKey, colKey) {
   return {
     count: 0,
     push: function(record) { this.count++; },
@@ -32,7 +32,7 @@ Here is an example of an aggregator-generating function "countUnique", which can
 <pre>
 var countUnique = function(attributeArray) {
   var attribute = attributeArray[0];
-  return function() {
+  return function(data, rowKey, colKey) {
     return {
       uniq: [],
       push: function(record) {
