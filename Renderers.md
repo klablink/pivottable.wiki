@@ -1,4 +1,4 @@
-The `renderer` parameter to the `pivot()` function defines what the user will actually see. It takes as a parameter a `PivotData` object and returns a `jQuery` object which `pivot()` will inject into the DOM at the right place.
+The `renderer` parameter to the `pivot()` function defines what the user will actually see. It takes as parameters a `PivotData` object and an options object and returns a `jQuery` object which `pivot()` will inject into the DOM at the right place.
 
 The `renderers` parameter to the `pivotUI()` function is a dictionary of such functions.
 
