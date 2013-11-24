@@ -1,4 +1,4 @@
-Some issues/questions come up more than once and I'll try to pull together some boilerplate answers and collect issue links here.
+Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
 
 ### Internationalization
 
