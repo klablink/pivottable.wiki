@@ -18,11 +18,15 @@ PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and i
 
 ### Sorting in built-in Table Renderer
 
+Issues: [#48](https://github.com/nicolaskruchten/pivottable/issues/48)
+
 PivotTable.js today sorts column and row headers using a rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer.
 
 **Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
 ### Drilldown in built-in Table Renderer
+
+Issues: [#33](https://github.com/nicolaskruchten/pivottable/issues/33)
 
 Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. 
 
@@ -37,6 +41,8 @@ The built-in Table Renderer doesn't support subtotals.
 **Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
 ### Exporting Renderer output
+
+Issues: [#58](https://github.com/nicolaskruchten/pivottable/issues/58)
 
 Exporting the Renderer output to some non-HTML format seems to be a popular request. There aren't any features in this library specifically aimed at doing this, and while I would be happy to make exporting easier, I think that this feature is a bit out of scope for this library, given the variety of possible Renderers.
 
