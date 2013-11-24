@@ -1,5 +1,9 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
 
+### Nothing showing up with `sum` or `average` in the demo
+
+The default Aggregator is `count`, which doesn't take any parameters, it just counts records. `sum` and `average`, on the other hand, take a parameter (what to sum? what to average?) so you need to drag one of the attributes into the aggregator area to specify this parameter. A screenshot of this is available in the [UI Tutorial](UI-Tutorial#a-little-more).
+
 ### Internationalization
 
 You can pass in `localeStrings` parameters to `pivotUI()`, `pivot()` and the default Table and Google Chart renderers to override all user-visible text. Renderer and Aggregator names, where they show up, come from the keys of the `renderers` and `aggregators` objects passed into `pivotUI()` and so are overridable also.
