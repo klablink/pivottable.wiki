@@ -30,6 +30,8 @@ Some pivot table implementations allow you to 'drill down' or 'drill through' a 
 
 ### (Optionally Collapsable) Subtotals in built-in Table Renderer
 
+Issues: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
+
 The built-in Table Renderer doesn't support subtotals.
 
 **Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
