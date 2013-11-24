@@ -1,5 +1,9 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers and collect issue links here.
 
+### Internationalization
+
+You can pass in `localeStrings` parameters to `pivotUI()`, `pivot()` and the default Table and Google Chart renderers to override all user-visible text. Renderer and Aggregator names, where they show up, come from the keys of the `renderers` and `aggregators` objects passed into `pivotUI()` and so are overridable also.
+
 ### Multiple Aggregators in the UI and Renderers
 
 PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderers and I'm not sure how to support multiple Aggregators gracefully in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators.
