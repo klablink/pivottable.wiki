@@ -12,7 +12,7 @@ You can pass in `localeStrings` parameters to `pivotUI()`, `pivot()` and the def
 
 PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderers and I'm not sure how to support multiple Aggregators gracefully in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators.
 
-**Current answer**: if you need this feature you could implement your own custom Renderer using the built-in Table Renderer as a starting point but if you need UI support you may need to modify the UI code. I would love a pull request for this.
+**Current answer**: if you need this feature you could implement your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/nicolaskruchten/pivottable/issues/30) but if you need UI support you may need to modify the UI code. I would love a pull request for this.
 
 ### Sorting in built-in Table Renderer
 
