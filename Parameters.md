@@ -48,6 +48,8 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds t
 * `renderer`: function to generate output from pivot data structure (defaults to simple table, see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 * `derivedAttributes`: object to define derived attributes, defaults to `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 * `filter`: function called on each record, returns `false` if the record is to be excluded from the output, defaults to returning true
+* `rendererOptions`: object passed through to renderer as options
+* `localeStrings`: locale-specific strings for error messages
 
 
 ##`pivotUI(input [,options [,overwrite]])`
@@ -68,5 +70,7 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds t
 * `derivedAttributes`: object to define derived attributes, default is `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 * `hiddenAttributes`: array of strings, defaults to `[]`, contains attribute names to omit from the UI
 * `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
+* `rendererOptions`: object passed through to renderer as options
+* `localeStrings`: locale-specific strings for UI display
 
 `overwrite` is a boolean defaulting to false which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
