@@ -18,7 +18,7 @@ PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and i
 
 ### Sorting in built-in Table Renderer
 
-Issues: [#48](https://github.com/nicolaskruchten/pivottable/issues/48)
+Issues: [#48](https://github.com/nicolaskruchten/pivottable/issues/48), [#44](https://github.com/nicolaskruchten/pivottable/issues/44)
 
 PivotTable.js today sorts column and row headers using a rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer.
 
@@ -26,7 +26,7 @@ PivotTable.js today sorts column and row headers using a rough cut at 'natural s
 
 ### Drilldown in built-in Table Renderer
 
-Issues: [#33](https://github.com/nicolaskruchten/pivottable/issues/33)
+Issues: [#33](https://github.com/nicolaskruchten/pivottable/issues/33), [#45](https://github.com/nicolaskruchten/pivottable/issues/45), [#55](https://github.com/nicolaskruchten/pivottable/issues/55)
 
 Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. 
 
