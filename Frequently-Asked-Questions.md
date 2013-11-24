@@ -1,5 +1,9 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers and collect issue links here.
 
+### Internationalization
+
+PivotTable.js currently hardcodes some english strings. I will try to extract these and make them overridable for internationalization purposes.
+
 ### Sorting in built-in Table Renderer
 
 PivotTable.js today sorts column and row headers using a rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer.
