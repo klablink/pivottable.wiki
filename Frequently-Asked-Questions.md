@@ -1,11 +1,5 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers and collect issue links here.
 
-### Internationalization in the UI and Renderers
-
-PivotTable.js currently hardcodes some english strings in the UI and Renderers. I will try to extract these and make them overridable for internationalization purposes.
-
-The Renderer and Aggregator names that show up in the UI come from the object keys passed into the options, so these are already overridable.
-
 ### Multiple Aggregators in the UI and Renderers
 
 PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderers and I'm not sure how to support multiple Aggregators gracefully in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators.
