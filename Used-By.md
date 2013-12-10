@@ -1,4 +1,4 @@
-Send me an email or create an Issue to get added to this page!
+Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/new) to get added to this page!
 
 PivotTable.js is used by:
 * [Nicolas Kruchten](http://nicolas.kruchten.com)
