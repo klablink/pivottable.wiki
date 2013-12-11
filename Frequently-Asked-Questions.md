@@ -8,7 +8,7 @@ The default Aggregator is `count`, which doesn't take any parameters, it just co
 
 ### Internationalization/Localization (i18n/l10n)
 
-You can pass in `localeStrings` parameters to `pivotUI()`, `pivot()` and the default Table and Google Chart renderers to override all user-visible text. Renderer and Aggregator names, where they show up, come from the keys of the `renderers` and `aggregators` objects passed into `pivotUI()` and so are overridable also.
+You can pass in `localeStrings` parameters to `pivotUI()`, `pivot()` and the default Table and Google Chart renderers to override all user-visible text. Renderer and Aggregator names, where they show up, come from the keys of the `renderers` and `aggregators` objects passed into `pivotUI()` and so are overridable also. Aggregator number formatting and labelling can be overridden using the provided `l10nWrapper`.
 
 ### Multiple Aggregators in the UI and Renderers
 
