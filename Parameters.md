@@ -62,13 +62,14 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds t
 
 * `renderers`: dictionary of rendering functions, defaulting with various table renderers (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 * `aggregators`: dictionary of generators for aggregation functions in dropdown, defaulting to common aggregators (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
-* `rows`: array of attribute names to prepopulate in row area, default is `[]`
-* `cols`: array of attribute names to prepopulate in cols area, default is `[]`
-* `vals`: array of attribute names to prepopulate in vals area, default is `[]` (gets passed to aggregator generating function)
-* `aggregatorName`: aggregator to prepopulate in dropdown (key to `aggregators` object), default is first key in `aggregators`
-* `rendererName`: renderer to prepopulate in radio button (key to `renderers` object), default is first key in `renderers`
-* `derivedAttributes`: object to define derived attributes, default is `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
+* `rows`: array of strings, attribute names to prepopulate in row area, default is `[]`
+* `cols`: array of strings,  attribute names to prepopulate in cols area, default is `[]`
+* `vals`: array of strings,  attribute names to prepopulate in vals area, default is `[]` (gets passed to aggregator generating function)
+* `aggregatorName`: string, aggregator to prepopulate in dropdown (key to `aggregators` object), default is first key in `aggregators`
+* `rendererName`: string, renderer to prepopulate in radio button (key to `renderers` object), default is first key in `renderers`
+* `derivedAttributes`: object, defines derived attributes, default is `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 * `filter`: function called on each record, returns `false` if the record is to be excluded from the output or `true` otherwise, (defaults to returning `true` for all records)
+* `exclusions`: object, defaults to `{}`, keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering (used to prepopulate the filter menus that appear on double-click)
 * `hiddenAttributes`: array of strings, defaults to `[]`, contains attribute names to omit from the UI
 * `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
 * `rendererOptions`: object, defaults to null, passed through to renderer as options
