@@ -5,3 +5,4 @@ PivotTable.js is used by:
 * [Datacratic](http://datacratic.com)
 * [busYtimesheet](http://www.busytimesheet.com)
 * [Aha!](http://www.aha.io)
+* [Metric Insights](http://metricinsights.com)
