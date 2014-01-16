@@ -2,7 +2,7 @@
 
 * [[Aggregators]]
 * [[Derived Attributes]]
-* [[Frequently Asked Questions]]
+* [FAQ][Frequently Asked Questions]
 * [[Google Chart support]]
 * [[Input Formats]]
 * [[Parameters]]
