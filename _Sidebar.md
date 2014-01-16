@@ -4,6 +4,6 @@
 * [[Input Formats]]
 * [[Aggregators]]
 * [[Derived Attributes]]
-* [[Google Chart support]]
 * [[Renderers]]
+* [[Google Chart support]]
 * [[Used By]]
