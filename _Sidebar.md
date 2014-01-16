@@ -1,11 +1,11 @@
 **Table of Contents**
 
+* [[Frequently Asked Questions]]
+* [[UI Tutorial]]
+* [[Parameters]]
+* [[Input Formats]]
 * [[Aggregators]]
 * [[Derived Attributes]]
-* [FAQ][[Frequently Asked Questions]]
 * [[Google Chart support]]
-* [[Input Formats]]
-* [[Parameters]]
 * [[Renderers]]
-* [[UI Tutorial]]
 * [[Used By]]
