@@ -1,5 +1,4 @@
-
-* [FAQ](Frequently Asked Questions)
+* [[Frequently Asked Questions]]
 * [[UI Tutorial]]
 * [[Parameters]]
 * [[Input Formats]]
