@@ -1,6 +1,5 @@
-**Table of Contents**
 
-* [[Frequently Asked Questions]]
+* [FAQ](Frequently Asked Questions)
 * [[UI Tutorial]]
 * [[Parameters]]
 * [[Input Formats]]
