@@ -1,6 +1,5 @@
 Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/new) to get added to this page!
 
-PivotTable.js is used by:
 ### [Nicolas Kruchten](http://nicolas.kruchten.com)
 ### [Datacratic](http://datacratic.com)
 ### [Plugin for Oracle Apex](http://ora-00001.blogspot.com.br/2013/10/pivot-table-plugin-for-apex.html)
