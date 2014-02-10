@@ -6,4 +6,5 @@
 * [[Derived Attributes]]
 * [[Renderers]]
 * [[Google Chart support]]
+* [[Contribution Guidelines]]
 * [[Used By]]
