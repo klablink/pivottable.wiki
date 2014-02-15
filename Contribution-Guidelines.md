@@ -1,4 +1,4 @@
-Pull requests to this project are very welcome! They are most likely to be merged in if they hew to this project's basic goals, scope and structure:
+[Pull requests](https://help.github.com/articles/using-pull-requests) to this project are very welcome! They are most likely to be merged in if they hew to this project's basic goals, scope and structure:
 
 * It's probably best to log an issue to report a bug or ask how something is meant to be done before jumping in and modifying the code, if only to confirm that there isn't another way to do what you're aiming for :)
 * Multiple small pull requests which aim to solve clearly-stated problems are preferable to large pull requests which make many unrelated changes
