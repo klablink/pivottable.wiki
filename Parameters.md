@@ -73,7 +73,7 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds t
 * `hiddenAttributes`: array of strings, defaults to `[]`, contains attribute names to omit from the UI
 * `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
 * `rendererOptions`: object, defaults to null, passed through to renderer as options
-* `onRefresh`: function, called upon renderer refresh
+* `onRefresh`: function, called upon renderer refresh with an object representing the current UI settings
 * `localeStrings`: object, defaults to English strings, locale-specific strings for UI display
 * `autoSortUnusedAttrs`: boolean, defaults to false, controls whether or not unused attributes are kept sorted in the UI
 * `unusedAttrsVertical`: boolean, defaults to false, controls whether or not unused attributes are shown vertically instead of the default which is horizontally
