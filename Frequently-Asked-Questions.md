@@ -4,13 +4,13 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 Issues: [#54](https://github.com/nicolaskruchten/pivottable/issues/54), [#42](https://github.com/nicolaskruchten/pivottable/issues/42)
 
-The default Aggregator is `count`, which doesn't take any parameters, it just counts records. `sum` and `average`, on the other hand, take a parameter (what to sum? what to average?) so you need to drag one of the attributes into the aggregator area to specify this parameter. A screenshot of this is available in the [UI Tutorial](UI-Tutorial#a-little-more).
+The default Aggregator is `Count`, which doesn't take any parameters, it just counts records. `Sum` and `Average`, on the other hand, take a parameter (i.e. what to sum? what to average?) so you need to drag one of the attributes into the aggregator area (under the aggregator dropdown) to specify this parameter. A screenshot of this is available in the [UI Tutorial](UI-Tutorial#a-little-more).
 
-### Internationalization/Localization (i18n/l10n)
+### Localization (l10n)
 
 Issues: [#91](https://github.com/nicolaskruchten/pivottable/issues/91), [#61](https://github.com/nicolaskruchten/pivottable/issues/61)
 
-You can pass in `localeStrings` parameters to `pivotUI()`, `pivot()` and the default Table and Google Chart renderers to override all user-visible text. Renderer and Aggregator names, where they show up, come from the keys of the `renderers` and `aggregators` objects passed into `pivotUI()` and so are overridable also. Aggregator number formatting and labelling can be overridden using the provided (slightly clunky, sorry!) `l10nWrapper`.
+PivotTable.js now has full localization support, see [[Localization]].
 
 ### Multiple Aggregators in the UI and Renderers
 

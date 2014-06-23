@@ -1,0 +1,7 @@
+By default, PivotTable.js renders a UI with English-language string constants, and all of the default number-formatting follows US conventions (i.e. `,` as the thousands separator, `.` as the decimal separator). Like almost everything else with this library, however, this is overrideable.
+
+The object found at `$.pivotUtilities.locales` contains locale-specific aggregators, renderers and locale-strings. By default the only entry is in this array is under the key `en`. The `locale` parameter to `pivotUI()` (see [[Parameters]]) controls which locale is used, and the default value is `en`. The net effect of this is that the *default* aggregators, renderers and locale-strings are in the `en` locale, although they remain overridable.
+
+To localize PivotTable.js, you need to first add an entry to `$.pivotUtilities.locales` (i.e. by loading an additional 'language pack' Javascript file which does this) and then call `pivotUI()` with the `locale` parameter set accordingly. An example of a French 'language pack' is provided with PivotTable.js here and a demo of the French localization is here.
+
+The more flexible but harder way to localize is to pass in your own values to the `renderers`, `aggregators` and `localeStrings` parameters when calling `pivotUI()`.

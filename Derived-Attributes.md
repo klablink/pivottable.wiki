@@ -37,3 +37,5 @@ The second parameter interpolates as follows:
 * **%S**: zeroPad(date.getSeconds())
 
 Remember that PivotTable.js uses a fairly simple natural sort so if you want to pivot across, say, month names (%n) then make sure you include the month number first (i.e. use "%m-%n" as your formatting string) otherwise your months will be sorted alphabetically!
+
+*Localization note:* The third and fourth parameters to the `dateFormat` deriver are arrays of locale-specific month and day names, and they default to English values.

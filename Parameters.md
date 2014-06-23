@@ -1,4 +1,4 @@
-There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()`, both implemented as jQuery plugins, as well as a bunch of helpers and templates.
+There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()` (see below), both implemented as jQuery plugins, as well as a bunch of helpers and templates accessible via `$.pivotUtilities`.
 
 Despite the fact that this is described as a Javascript library, it's actually written in [CoffeeScript](http://coffeescript.org). You can compile `pivot.coffee` into `pivot.js` with `coffee -c pivot.coffee` or you can use the precompiled JS file from the `examples` directory.
 
@@ -19,7 +19,7 @@ appends this table to `$("#output")` (the default, *overridable* behaviour is to
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple.png)
 
-A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)):
+A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)):
 
 	$("#output").pivotUI(
 	    [
@@ -52,7 +52,7 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds t
 * `localeStrings`: locale-specific strings for error messages
 
 
-##`pivotUI(input [,options [,overwrite]])`
+##`pivotUI(input [,options [,overwrite [,locale]]])`
 
 `pivotUI` will essentiall draw a UI and then call `pivot`. It will call `pivot` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
 
@@ -74,8 +74,10 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yeilds t
 * `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
 * `rendererOptions`: object, defaults to null, passed through to renderer as options
 * `onRefresh`: function, called upon renderer refresh with an object representing the current UI settings
-* `localeStrings`: object, defaults to English strings, locale-specific strings for UI display
+* `localeStrings`: object, defaults to English strings (see `locale` parameter below), locale-specific strings for UI display
 * `autoSortUnusedAttrs`: boolean, defaults to false, controls whether or not unused attributes are kept sorted in the UI
 * `unusedAttrsVertical`: boolean, defaults to false, controls whether or not unused attributes are shown vertically instead of the default which is horizontally
 
-`overwrite` is a boolean defaulting to false which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
+`overwrite` is a boolean defaulting to `false` which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
+
+`locale` is a string defaulting to `en` which controls the *default* locale for things like number formatting and error messages. Regardless of this setting, you can still override the default aggregators (which control number formatting) and error message strings. If this is set to something other than `en` you will have to load a locale-specific packages which creates this locale for you. See [[Localization]] for more info.
