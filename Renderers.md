@@ -2,7 +2,7 @@ The `renderer` parameter to the `pivot()` function defines what the user will ac
 
 The `renderers` parameter to the `pivotUI()` function is a dictionary of such functions.
 
-The renderer mechanism is fairly generic, so it should be possible to write some fairly interesting renderers in a variety of frameworks. PivotTable.js ships with a Table renderer that has some neat extensions for visualization such as Heatmaps and Table Barcharts, as well as a renderer which leverages Google Charts.
+The renderer mechanism is fairly generic, so it should be possible to write some fairly interesting renderers in a variety of frameworks. PivotTable.js ships with a Table renderer that has some neat extensions for visualization such as Heatmaps and Table Barcharts, as well as a renderer which leverages Google Charts and D3.
 
 
 ##Built-in renderers
