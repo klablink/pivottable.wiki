@@ -4,4 +4,4 @@ The object found at `$.pivotUtilities.locales` contains locale-specific aggregat
 
 To localize PivotTable.js, you need to first add an entry to `$.pivotUtilities.locales` (i.e. by loading an additional 'language pack' Javascript file which does this) and then call `pivotUI()` with the `locale` parameter set accordingly. An example of a French 'language pack' is provided with PivotTable.js as [pivot.fr.coffee](https://github.com/nicolaskruchten/pivottable/blob/master/pivot.fr.coffee) or compiled to [pivot.fr.js](https://github.com/nicolaskruchten/pivottable/blob/master/dist/pivot.fr.js) and there is [an example of the French localization in action](http://nicolas.kruchten.com/pivottable/examples/mps_fr.html) in the examples section.
 
-The more flexible, more involved way to localize is to pass in your own values to the `renderers`, `aggregators` and `localeStrings` parameters on every call to `pivotUI()`.
+The older, more flexible, more involved way to localize is to pass in your own values to the `renderers`, `aggregators` and `localeStrings` parameters on every call to `pivotUI()`.
