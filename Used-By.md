@@ -4,6 +4,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 ### [Datacratic](http://datacratic.com)
 ### [Plugin for Oracle Apex](http://ora-00001.blogspot.com.br/2013/10/pivot-table-plugin-for-apex.html)
 ### [Metric Insights](http://metricinsights.com)
+### [¿Dónde juegan? World Cup visualization](http://gabitoju.uy/datalab/wc2014_players.html)
 ### [busYtimesheet](http://www.busytimesheet.com)
 
 ![busYtimesheet](https://f.cloud.github.com/assets/203523/1932595/1a64b99a-7ece-11e3-9866-255185cf43f2.png)
@@ -16,3 +17,5 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 ### [Advanced HMO](https://rx.advancedhmo.com/)
 
 ![Advanced HMO](https://f.cloud.github.com/assets/406591/1931486/bc4eb3dc-7ebf-11e3-8477-788d4aa34b71.png)
+
+
