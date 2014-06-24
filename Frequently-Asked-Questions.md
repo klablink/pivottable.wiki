@@ -10,7 +10,7 @@ The default Aggregator is `Count`, which doesn't take any parameters, it just co
 
 Issues: [#91](https://github.com/nicolaskruchten/pivottable/issues/91), [#61](https://github.com/nicolaskruchten/pivottable/issues/61)
 
-PivotTable.js now has full localization support, see [[Localization]].
+PivotTable.js now has full localization support, see [[Localization]]. 
 
 ### Multiple Aggregators in the UI and Renderers
 
