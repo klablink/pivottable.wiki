@@ -91,4 +91,13 @@ var successRate = function() { return sumOverSum()(["successes", "trials"]); }
 
 The careful reader will note an extra set of parentheses in the snippet above: `sumOverSum()(["successes", "trials"])`. This is where you can pass in extra parameters to the template, most usefully a custom output formatting function. If you are writing a 'language pack' for [[Localization]] purposes, this is where you can specify your thousands and decimal separators etc. Additionally, if you are creating an aggregator you know will be used for percentages, you can add `%` as a suffix, or if you know the aggregator operates on currencies, you can prefix a `$` and put negative values in parentheses. Finally, the output of the output formatter can be HTML, so you can even customize the colour, size, etc of your output, or insert images or charts or whatever.
 
+The built-in `$.pivotUtilities.numberFormat` helper can be used to create formatters. For example let's say I wanted a `successRate` aggregator with French-style number formatting. I could use:
+
+<pre>
+var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
+var numberFormat = $.pivotUtilities.numberFormat;
+var frFormat = numberFormat(thousandsSep=" ", decimalSep=",");
+var successRate = function() { return sumOverSum(frFormat)(["successes", "trials"]); }
+</pre>
+
 Note that if you wanted to use define a `successRate` similar to above to use as an `aggregator` parameter to `pivot()` rather than `pivotUI()`, you would not need to wrap it in a extra function call, you would just pass `sumOverSum()(["successes", "trials"])` as the aggregator parameter.
