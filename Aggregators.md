@@ -78,27 +78,17 @@ var successRate = function() {
 };
 </pre>
 
-##Built-in aggregators
+##Built-in Aggregators and Aggregator Templates
 
-Some built-in aggregator generators are available under `$.pivotUtilities.aggregators`
+Some built-in aggregator generators are available under `$.pivotUtilities.aggregators`, and these are created by using less-specialized "aggregator templates" (i.e. aggregator generator generators) available under `$.pivotUtilities.aggregatorTemplates`.
 
-As it happens, calculating the sort of rate above is pretty common, so PivotTable.js already includes a `sumOverSum` aggregator generator that you can wrap for this purpose, like this:
+For example, calculating the sort of rate above is pretty common, so PivotTable.js already includes a `sumOverSum` aggregator template that you can wrap for this purpose, like this:
 
 <pre>
-var sumOverSum = $.pivotUtilities.aggregators.sumOverSum;
-var successRate = function() { return sumOverSum(["successes", "trials"]); }
+var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
+var successRate = function() { return sumOverSum()(["successes", "trials"]); }
 </pre>
 
-Note that if you wanted to use the `successRate` defined above as a `aggregator` parameter to `pivot()`, you will need to use only the inner function, which returns the object, rather than the generator function thereof.
+The careful reader will note an extra set of parentheses in the snippet above: `sumOverSum()(["successes", "trials"])`. This is where you can pass in extra parameters to the template, most usefully a custom output formatting function. If you are writing a 'language pack' for [[Localization]] purposes, this is where you can specify your thousands and decimal separators etc. Additionally, if you are creating an aggregator you know will be used for percentages, you can add `%` as a suffix, or if you know the aggregator operates on currencies, you can prefix a `$` and put negative values in parentheses. Finally, the output of the output formatter can be HTML, so you can even customize the colour, size, etc of your output, or insert images or charts or whatever.
 
-The full list of built-in aggregators available are:
-
-* `count()`: returns a count of records
-* `countUnique([x])`: counts unique values of the attribute x
-* `listUnique([x])`: returns comma-separated list of unique values of attribute x
-* `sum([x])`: returns the sum of the values of attribute x
-* `intSum([x])`: returns the sum of the values of attribute x, without the portion after the decimal point
-* `average([x])`: returns the mean of the values of attribute x
-* `sumOverSum([x, y])`: returns the sum of attribute x over the sum of attribute y
-* `ub80([x, y])`, `lb80([x, y])`: returns the upper or lower bound of the 80% binomial confidence interval of the sum of attribute x over the sum of attribute y, assuming that y represents Bernouilli trials and x represents successes
-* `sumAsFractionOfTotal([x])`, `sumAsFractionOfRow([x])`, `sumAsFractionOfCol([x])`, `countAsFractionOfTotal()` etc...: returns the sum of the values of attribute x (or the record count) as a percentage of the overall/row/column total 
+Note that if you wanted to use define a `successRate` similar to above to use as an `aggregator` parameter to `pivot()` rather than `pivotUI()`, you would not need to wrap it in a extra function call, you would just pass `sumOverSum()(["successes", "trials"])` as the aggregator parameter.
