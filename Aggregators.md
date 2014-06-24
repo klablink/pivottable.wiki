@@ -100,4 +100,14 @@ var frFormat = numberFormat(thousandsSep=" ", decimalSep=",");
 var successRate = function() { return sumOverSum(frFormat)(["successes", "trials"]); }
 </pre>
 
+If you wanted an aggregator more like the built-in one where the user could specify which fields are "successes" and "trials", but still with French-style number formatting, then you would peel off one layer of function calls:
+
+<pre>
+var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
+var numberFormat = $.pivotUtilities.numberFormat;
+var frFormat = numberFormat(thousandsSep=" ", decimalSep=",");
+var frenchSumOverSum = sumOverSum(frFormat);
+</pre>
+
+
 Note that if you wanted to use define a `successRate` similar to above to use as an `aggregator` parameter to `pivot()` rather than `pivotUI()`, you would not need to wrap it in a extra function call, you would just pass `sumOverSum()(["successes", "trials"])` as the aggregator parameter.
