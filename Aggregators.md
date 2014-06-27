@@ -96,7 +96,7 @@ The built-in `$.pivotUtilities.numberFormat` helper can be used to create format
 <pre>
 var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
 var numberFormat = $.pivotUtilities.numberFormat;
-var frFormat = numberFormat(thousandsSep=" ", decimalSep=",");
+var frFormat = numberFormat({thousandsSep:" ", decimalSep:","});
 var successRate = function() { return sumOverSum(frFormat)(["successes", "trials"]); }
 </pre>
 
@@ -105,7 +105,7 @@ If you wanted an aggregator more like the built-in one where the user could spec
 <pre>
 var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
 var numberFormat = $.pivotUtilities.numberFormat;
-var frFormat = numberFormat(thousandsSep=" ", decimalSep=",");
+var frFormat = numberFormat({thousandsSep:" ", decimalSep:","});
 var frenchSumOverSum = sumOverSum(frFormat);
 </pre>
 
