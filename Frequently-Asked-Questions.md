@@ -1,17 +1,5 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
 
-### Nothing showing up with `sum` or `average` in the demo
-
-Issues: [#54](https://github.com/nicolaskruchten/pivottable/issues/54), [#42](https://github.com/nicolaskruchten/pivottable/issues/42)
-
-The default Aggregator is `Count`, which doesn't take any parameters, it just counts records. `Sum` and `Average`, on the other hand, take a parameter (i.e. what to sum? what to average?) so you need to drag one of the attributes into the aggregator area (under the aggregator dropdown) to specify this parameter. A screenshot of this is available in the [UI Tutorial](UI-Tutorial#a-little-more).
-
-### Localization (l10n)
-
-Issues: [#91](https://github.com/nicolaskruchten/pivottable/issues/91), [#61](https://github.com/nicolaskruchten/pivottable/issues/61)
-
-PivotTable.js now has full localization support, see [[Localization]]. 
-
 ### Multiple Aggregators in the UI and Renderers
 
 Issues: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
