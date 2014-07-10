@@ -1,5 +1,15 @@
 The input data is a set of **records** with **attributes** rather than rows with columns, as the pivot table output has rows and columns and having separate nomenclature keeps things from getting confusing.
 
+###CSV Files
+
+PivotTable.js can consume the output of [jquery-csv](https://code.google.com/p/jquery-csv/)
+
+	<script>
+		var input = $.csv.toArrays(csvString);
+	</script>
+
+Two demos of this can be found here: [loading a CSV file from a server](http://nicolas.kruchten.com/pivottable/examples/mps_csv.html) and [loading a CSV file from your local machine without uploading to a server](http://nicolas.kruchten.com/pivottable/examples/local.html)
+
 ###Arrays of objects
 
 One object per record, the object's keys are the attribute names.
