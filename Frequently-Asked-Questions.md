@@ -50,8 +50,8 @@ PivotTable.js ships with supported Google Charts and D3 renderers, but there are
 
 ### Pie Charts and Scatterplots in the Google Chart renderers
 
-Issues: [#66](../issues/66), [#160](../issues/160)
+Issues: [#66](../issues/66), [#160](../issues/160), [#188](../pull/188)
 
 Why aren't Pie Charts and Scatterplots included in the Google Chart renderers?
 
-**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../issues/66#issuecomment-28483160)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213))
+**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213))
