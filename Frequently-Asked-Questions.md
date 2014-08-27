@@ -39,3 +39,19 @@ Issues: [#58](https://github.com/nicolaskruchten/pivottable/issues/58)
 Exporting the Renderer output to some non-HTML format seems to be a popular request. There aren't any features in this library specifically aimed at doing this, and while I would be happy to make exporting easier, I think that this feature is a bit out of scope for this library, given the variety of possible Renderers.
 
 **Current answer**: you should add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting.
+
+### Supporting Charting library X (ChartJS, HighCharts etc)
+
+Issues: [#200](../issues/200), [#193](../issues/193), [#160](../issues/160)
+
+PivotTable.js ships with supported Google Charts and D3 renderers, but there are many other visualization systems out there. How can I use my favourite visualization system?
+
+**Current answer**: It is not a stated goal of this project to support every visualization library, merely to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3 renderers as a starting point to creating your own.
+
+### Pie Charts and Scatterplots in the Google Chart renderers
+
+Issues: [#66](../issues/66), [#160](../issues/160)
+
+Why aren't Pie Charts and Scatterplots included in the Google Chart renderers?
+
+**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../issues/66#issuecomment-28483160)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213))
