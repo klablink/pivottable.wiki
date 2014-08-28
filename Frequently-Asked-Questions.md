@@ -32,9 +32,9 @@ The built-in Table Renderer doesn't support subtotals.
 
 **Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
-### Exporting Renderer output
+### Exporting Renderer output to Excel or Images
 
-Issues: [#58](https://github.com/nicolaskruchten/pivottable/issues/58)
+Issues: [#58](../issues/58), [#187](../issues/187), [#112](../issues/112), [#204](../issues/204)
 
 Exporting the Renderer output to some non-HTML format seems to be a popular request. There aren't any features in this library specifically aimed at doing this, and while I would be happy to make exporting easier, I think that this feature is a bit out of scope for this library, given the variety of possible Renderers.
 
