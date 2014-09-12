@@ -44,7 +44,7 @@ Exporting the Renderer output to some non-HTML format seems to be a popular requ
 
 Issues: [#200](../issues/200), [#193](../issues/193), [#160](../issues/160)
 
-PivotTable.js ships with supported Google Charts and D3 renderers, but there are many other visualization systems out there. How can I use/are there plans to support <my favourite visualization system>?
+PivotTable.js ships with supported Google Charts and D3 renderers, but there are many other visualization systems out there. How can I use/are there plans to support my favourite visualization system?
 
 **Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3 renderers as a starting point to creating your own.
 
