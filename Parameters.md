@@ -47,7 +47,7 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yields t
 * `aggregator`: constructor for an object which will aggregate results per cell, defaults to `count()` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
 * `renderer`: function to generate output from pivot data structure (defaults to simple table, see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 * `derivedAttributes`: object to define derived attributes, defaults to `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
-* `filter`: function called on each record, returns `false` if the record is to be excluded from the output or `true` otherwise, (defaults to returning `true` for all records)
+* `filter`: function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise, (defaults to returning `true` for all records)
 * `rendererOptions`: object passed through to renderer as options
 * `localeStrings`: locale-specific strings for error messages
 
@@ -68,7 +68,7 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yields t
 * `aggregatorName`: string, aggregator to prepopulate in dropdown (key to `aggregators` object), default is first key in `aggregators`
 * `rendererName`: string, renderer to prepopulate in radio button (key to `renderers` object), default is first key in `renderers`
 * `derivedAttributes`: object, defines derived attributes, default is `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
-* `filter`: function called on each record, returns `false` if the record is to be excluded from the output or `true` otherwise, (defaults to returning `true` for all records)
+* `filter`: function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise, (defaults to returning `true` for all records)
 * `exclusions`: object, defaults to `{}`, keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering (used to prepopulate the filter menus that appear on double-click)
 * `hiddenAttributes`: array of strings, defaults to `[]`, contains attribute names to omit from the UI
 * `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
