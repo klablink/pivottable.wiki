@@ -19,7 +19,7 @@ appends this table to `$("#output")` (the default, *overridable* behaviour is to
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple.png)
 
-A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)):
+A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)):
 
 	$("#output").pivotUI(
 	    [
@@ -33,6 +33,8 @@ A slight change to the code (calling `pivotUI()` instead of `pivot()` ) yields t
 	);
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple_ui.png)
+
+Note that `pivot()` and `pivotUI()` take different parameters in general, even though in the example above we passed the same parameters to both.
 
 ##`pivot(input [,options])`
 
