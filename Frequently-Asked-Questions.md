@@ -8,6 +8,14 @@ PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and i
 
 **Current answer**: if you need this feature you could implement your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/nicolaskruchten/pivottable/issues/30)) but if you need UI support you may need to modify the UI code. I would love a pull request for this.
 
+### Accessing/saving PivotTable State
+
+Issues: [saved search](https://github.com/nicolaskruchten/pivottable/issues?q=is%3Aissue+onrefresh)
+
+How can I access the user-selected options and/or state of the PivotTable?
+
+**Current answer**: you can pass in a parameter to `pivotUI()` called `onRefresh` which is a function which will be called with the current configuration every time the user changes anything in the UI. If you call `pivotUI()` with this configuration and the same input, it will restore this state. This can be used to store the configuration in a cookie, or save/reload state etc.
+
 ### Sorting in built-in Table Renderer
 
 Issues: [#48](https://github.com/nicolaskruchten/pivottable/issues/48), [#44](https://github.com/nicolaskruchten/pivottable/issues/44)
