@@ -1,5 +1,7 @@
 
-You can follow along with these instructions at the [demo page](http://nicolaskruchten.github.io/pivottable/examples/mps.html)
+![](http://nicolaskruchten.github.io/pivottable/images/animation.gif)
+
+You can follow along with the instructions below at the [demo page](http://nicolaskruchten.github.io/pivottable/examples/mps.html)
 
 
 ###Initial state of UI with Canadian MP's dataset
