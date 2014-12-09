@@ -1,7 +1,7 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
 
-* [#multiple-aggregators-in-the-ui-and-renderers](Multiple Aggregators in the UI and Renderers)
-* [#pie-charts-and-scatterplots-in-the-google-chart-renderers](Pie Charts and Scatterplots in the Google Chart renderers)
+* [Multiple Aggregators in the UI and Renderers](#multiple-aggregators-in-the-ui-and-renderers)
+* [Pie Charts and Scatterplots in the Google Chart renderers](#pie-charts-and-scatterplots-in-the-google-chart-renderers)
 
 ### Multiple Aggregators in the UI and Renderers
 
