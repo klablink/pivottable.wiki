@@ -8,7 +8,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Subtotals in built-in Table Renderer](#optionally-collapsable-subtotals-in-built-in-table-renderer)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
-* [Pie Charts and Scatterplots in the Google Chart renderers](#pie-charts-and-scatterplots-in-the-google-chart-renderers)
+* [Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers](#pie-charts-and-scatterplots-in-the-google-chart-renderers)
 
 ### Multiple Aggregators in the UI and Renderers
 
@@ -75,10 +75,10 @@ PivotTable.js ships with supported Google Charts and D3 renderers, but there are
 
 **Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3 renderers as a starting point to creating your own.
 
-### Pie Charts and Scatterplots in the Google Chart renderers
+### Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers
 
 Issues: [#66](../issues/66), [#160](../issues/160), [#188](../pull/188)
 
 Why aren't Pie Charts and Scatterplots included in the Google Chart renderers?
 
-**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213))
+**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213)). Geo charts are also not a good fit for the output of this library
