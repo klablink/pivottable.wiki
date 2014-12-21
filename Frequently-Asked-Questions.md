@@ -63,9 +63,9 @@ The built-in Table Renderer doesn't support subtotals.
 
 Issues: [#58](../issues/58), [#187](../issues/187), [#112](../issues/112), [#204](../issues/204)
 
-Exporting the Renderer output to some non-HTML format seems to be a popular request. There aren't any features in this library specifically aimed at doing this, and while I would be happy to make exporting easier, I think that this feature is a bit out of scope for this library, given the variety of possible Renderers.
+Exporting the Renderer output to some non-HTML format seems to be a popular request. There aren't any features in this library specifically aimed at doing this, and while I would be happy to make exporting easier, I think that this feature is a bit out of scope for this library, given the variety of possible Renderers. There is, however, an optional `export_renderers` file, which will generate TSV output similar to the Table Renderer, which can be copy-pasted to Excel.
 
-**Current answer**: you should add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting.
+**Current answer**: you should add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting, or you could implement your own renderer which includes an export function.
 
 ### Supporting Charting library X (ChartJS, HighCharts etc)
 
