@@ -13,80 +13,80 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 ### Multiple Aggregators in the UI and Renderers
 
-**Issues**: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
+**Related Issues**: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
 
-PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderers and I'm not sure how to support multiple Aggregators gracefully in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators.
+**Question**: How can I use multiple aggregators? For example, showing a table which has sum(x) and avg(x) or sum(x) and sum(y)?
 
-**Current answer**: if you need this feature you could implement your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/nicolaskruchten/pivottable/issues/30)) but if you need UI support you may need to modify the UI code. I would love a pull request for this.
+**Current answer**: PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderers and I'm not sure how to support multiple Aggregators gracefully in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators. If you need this feature you could implement your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/nicolaskruchten/pivottable/issues/30)) but if you need UI support you may need to modify the UI code. I would love a pull request for this.
 
 ### Accessing/saving PivotTable State
 
-Issues: [saved search](https://github.com/nicolaskruchten/pivottable/issues?q=is%3Aissue+onrefresh)
+**Related Issues**: [saved search](https://github.com/nicolaskruchten/pivottable/issues?q=is%3Aissue+onrefresh)
 
-How can I access the user-selected options and/or state of the PivotTable?
+**Question**: How can I access the user-selected options and/or state of the PivotTable?
 
 **Current answer**: you can pass in a parameter to `pivotUI()` called `onRefresh` which is a function which will be called with the current configuration every time the user changes anything in the UI. If you call `pivotUI()` with this configuration and the same input, it will restore this state. This can be used to store the configuration in a cookie, or save/reload state etc. You can see an [example of this in action here](http://nicolas.kruchten.com/pivottable/examples/onrefresh.html).
 
 ### Server-side integration
 
-Issues: [#150](https://github.com/nicolaskruchten/pivottable/issues/150)
+**Related Issues**: [#150](https://github.com/nicolaskruchten/pivottable/issues/150)
 
-Can I integrate PivotTable.js with an OLAP Server? Can some of the computation be done server-side?
+**Question**: Can I integrate PivotTable.js with an OLAP Server? Can some of the computation be done server-side?
 
 **Current answer**: PivotTable.js is designed to be a browser-side component, and requires all the data that it is to operate on to be supplied up front in the browser: no AJAX-style interactions once loaded. In that sense, you can integrate this library with any server which is able to provide data in a compatible format, but there is no 'deep' integration beyond the original data load. That said, some people in [#150](https://github.com/nicolaskruchten/pivottable/issues/150) seem to have gotten somewhere with different server-side models.
 
 ### Input Data Size
 
-Issues: [#36](https://github.com/nicolaskruchten/pivottable/issues/36), [#90](https://github.com/nicolaskruchten/pivottable/issues/90), [#203](https://github.com/nicolaskruchten/pivottable/issues/203)
+**Related Issues**: [#36](https://github.com/nicolaskruchten/pivottable/issues/36), [#90](https://github.com/nicolaskruchten/pivottable/issues/90), [#203](https://github.com/nicolaskruchten/pivottable/issues/203)
 
-How big can the input data be?
+**Question**: How big can the input data be?
 
 **Current answer**: the best answer so far is "try it and see", as the performance of the system will depend on the machine/browser being used, the exact nature of the aggregators etc. It's proven difficult to give rules of thumb for estimating what will work well beyond 100,000 records, but certainly up to that point results seem satisfactory for most applications.
 
 ### Sorting in built-in Table Renderer
 
-Issues: [#48](https://github.com/nicolaskruchten/pivottable/issues/48), [#44](https://github.com/nicolaskruchten/pivottable/issues/44)
+**Related Issues**: [#48](https://github.com/nicolaskruchten/pivottable/issues/48), [#44](https://github.com/nicolaskruchten/pivottable/issues/44)
 
-PivotTable.js today sorts column and row headers using a rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer.
+**Question**: How can I sort the table by cell value or using my own sorting function in the built-in Table Renderer?
 
-**Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+**Current answer**:  PivotTable.js today sorts column and row headers using a built-in rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
 ### Drilldown in built-in Table Renderer
 
-Issues: [#33](https://github.com/nicolaskruchten/pivottable/issues/33), [#45](https://github.com/nicolaskruchten/pivottable/issues/45), [#55](https://github.com/nicolaskruchten/pivottable/issues/55)
+**Related Issues**: [#33](https://github.com/nicolaskruchten/pivottable/issues/33), [#45](https://github.com/nicolaskruchten/pivottable/issues/45), [#55](https://github.com/nicolaskruchten/pivottable/issues/55)
 
-Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. 
+**Question**: How can I get 'drilldown' functionality in the built-in Table Renderer so that when I click or double-click on a cell, the relevant records are somehow made visible?
 
-**Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+**Current answer**: Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. . iIf you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
 ### (Optionally Collapsable) Subtotals in built-in Table Renderer
 
-Issues: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
+**Related Issues**: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
 
-The built-in Table Renderer doesn't support subtotals.
+**Question**: How can I display subtotals in the built-in Table Renderer?
 
-**Current answer**: if you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+**Current answer**: The built-in Table Renderer doesn't support subtotals. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
 ### Exporting Renderer output to Excel or Images
 
-Issues: [#58](../issues/58), [#187](../issues/187), [#112](../issues/112), [#204](../issues/204)
+**Related Issues**: [#58](../issues/58), [#187](../issues/187), [#112](../issues/112), [#204](../issues/204)
 
-Exporting the Renderer output to some non-HTML format seems to be a popular request. There aren't any features in this library specifically aimed at doing this, and while I would be happy to make exporting easier, I think that this feature is a bit out of scope for this library, given the variety of possible Renderers. There is, however, an optional `export_renderers` file, which will generate TSV output similar to the Table Renderer, which can be copy-pasted to Excel.
+**Question**: How can I export the output of the built-in Table Renderer to Excel? How can I export the output of the Google Charts Renderer to PNGs?
 
-**Current answer**: if the `export_renderers` add-on doesn't meet your needs, you could add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting, or you could implement your own renderer which includes an export function.
+**Current answer**: I think that this feature is a bit out of scope for this library, given the variety of possible Renderers. There is, however, an optional `export_renderers` file, which will generate TSV output similar to the Table Renderer, which can be copy-pasted to Excel. If the `export_renderers` add-on doesn't meet your needs, you could add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting, or you could implement your own renderer which includes an export function.
 
 ### Supporting Charting library X (ChartJS, HighCharts etc)
 
-Issues: [#200](../issues/200), [#193](../issues/193), [#160](../issues/160)
+**Related Issues**: [#200](../issues/200), [#193](../issues/193), [#160](../issues/160)
 
-PivotTable.js ships with supported Google Charts and D3 renderers, but there are many other visualization systems out there. How can I use/are there plans to support my favourite visualization system?
+**Question**: PivotTable.js ships with supported Google Charts and D3 renderers, but there are many other visualization systems out there. How can I use/are there plans to support my favourite visualization system?
 
 **Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3 renderers as a starting point to creating your own.
 
 ### Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers
 
-Issues: [#66](../issues/66), [#160](../issues/160), [#188](../pull/188)
+**Related Issues**: [#66](../issues/66), [#160](../issues/160), [#188](../pull/188)
 
-Why aren't Pie Charts and Scatterplots included in the Google Chart renderers?
+**Question**: Why aren't Pie Charts, Scatterplots, Maps or the other Google Chart plot types included in the Google Chart renderers?
 
 **Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213)). Geo charts are also not a good fit for the output of this library
