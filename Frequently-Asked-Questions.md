@@ -26,6 +26,13 @@ How can I access the user-selected options and/or state of the PivotTable?
 
 **Current answer**: you can pass in a parameter to `pivotUI()` called `onRefresh` which is a function which will be called with the current configuration every time the user changes anything in the UI. If you call `pivotUI()` with this configuration and the same input, it will restore this state. This can be used to store the configuration in a cookie, or save/reload state etc. You can see an [example of this in action here](http://nicolas.kruchten.com/pivottable/examples/onrefresh.html).
 
+### Server-side integration
+
+Issues: [#150](https://github.com/nicolaskruchten/pivottable/issues/150)
+
+Can I integrate PivotTable.js with an OLAP Server? Can some of the computation be done server-side?
+
+**Current answer**: PivotTable.js is designed to be a browser-side component, and requires all the data that it is to operate on to be supplied up front in the browser: no AJAX-style interactions once loaded. In that sense, you can integrate this library with any server which is able to provide data in a compatible format, but there is no 'deep' integration beyond the original data load. That said, some people in [#150](https://github.com/nicolaskruchten/pivottable/issues/150) seem to have gotten somewhere with different server-side models.
 
 ### Input Data Size
 
