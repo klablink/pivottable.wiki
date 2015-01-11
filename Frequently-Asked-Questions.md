@@ -73,7 +73,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Question**: How can I export the output of the built-in Table Renderer to Excel? How can I export the output of the Google Charts Renderer to PNGs?
 
-**Current answer**: I think that this feature is a bit out of scope for this library, given the variety of possible Renderers. There is, however, an optional `export_renderers` file, which will generate TSV output similar to the Table Renderer, which can be copy-pasted to Excel. If the `export_renderers` add-on doesn't meet your needs, you could add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting, or you could implement your own renderer which includes an export function.
+**Current answer**: I think that this feature is a bit out of scope for this library, given the variety of possible Renderers. There is, however, an optional `export_renderers` file, which will generate TSV output similar to the Table Renderer, which can be copy-pasted to Excel (see [example](http://nicolas.kruchten.com/pivottable/examples/mps_export.html)). If the `export_renderers` add-on doesn't meet your needs, you could add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting, or you could implement your own renderer which includes an export function.
 
 ### Supporting Charting library X (ChartJS, HighCharts etc)
 
