@@ -49,7 +49,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Question**: How can I sort the table by cell value or using my own sorting function in the built-in Table Renderer?
 
-**Current answer**:  PivotTable.js today sorts column and row headers using a built-in rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+**Current answer**:  PivotTable.js today sorts column and row headers using a built-in rough cut at 'natural sort' so it will sort letters and numbers intuitively. Sorting by cell-values is not currently possible with the built-in Table Renderer. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
 
 ### Drilldown in built-in Table Renderer
 
@@ -57,7 +57,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Question**: How can I get 'drilldown' functionality in the built-in Table Renderer so that when I click or double-click on a cell, the relevant records are somehow made visible?
 
-**Current answer**: Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. . iIf you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+**Current answer**: Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. . iIf you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
 
 ### (Optionally Collapsable) Subtotals in built-in Table Renderer
 
