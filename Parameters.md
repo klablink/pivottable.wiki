@@ -40,7 +40,7 @@ Note that `pivot()` and `pivotUI()` take different parameters in general, even t
 
 `pivot` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
 
-`input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats)).
+`input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
 
 `options` is an object with the following keys:
 
@@ -58,7 +58,7 @@ Note that `pivot()` and `pivotUI()` take different parameters in general, even t
 
 `pivotUI` will essentiall draw a UI and then call `pivot`. It will call `pivot` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
 
-`input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats)).
+`input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
 
 `options` is an object with the following keys:
 
