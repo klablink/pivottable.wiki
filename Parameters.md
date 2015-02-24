@@ -19,7 +19,7 @@ appends this table to `$("#output")` (the default, *overridable* behaviour is to
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple.png)
 
-A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)):
+A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)). **Note** that `pivot()` and `pivotUI()` take different parameters in general, even though in this case we can pass the same parameters to both.
 
 	$("#output").pivotUI(
 	    [
@@ -34,7 +34,7 @@ A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields t
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple_ui.png)
 
-Note that `pivot()` and `pivotUI()` take different parameters in general, even though in the example above we passed the same parameters to both.
+
 
 ##`pivot(input [,options])`
 
@@ -50,6 +50,7 @@ Note that `pivot()` and `pivotUI()` take different parameters in general, even t
 * `renderer`: function to generate output from pivot data structure (defaults to simple table, see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 * `derivedAttributes`: object to define derived attributes, defaults to `{}` (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 * `filter`: function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise, (defaults to returning `true` for all records)
+* `sorters`: function which is called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. See [example].(http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html)
 * `rendererOptions`: object passed through to renderer as options
 * `localeStrings`: locale-specific strings for error messages
 
@@ -73,12 +74,13 @@ Note that `pivot()` and `pivotUI()` take different parameters in general, even t
 * `filter`: function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise, (defaults to returning `true` for all records)
 * `exclusions`: object, defaults to `{}`, keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering (used to prepopulate the filter menus that appear on double-click)
 * `hiddenAttributes`: array of strings, defaults to `[]`, contains attribute names to omit from the UI
-* `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
-* `rendererOptions`: object, defaults to null, passed through to renderer as options
+* `sorters`: function which is called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. See [example].
 * `onRefresh`: function, called upon renderer refresh with an object representing the current UI settings
-* `localeStrings`: object, defaults to English strings (see `locale` parameter below), locale-specific strings for UI display
+* `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
 * `autoSortUnusedAttrs`: boolean, defaults to false, controls whether or not unused attributes are kept sorted in the UI
 * `unusedAttrsVertical`: boolean, defaults to false, controls whether or not unused attributes are shown vertically instead of the default which is horizontally
+* `rendererOptions`: object, defaults to null, passed through to renderer as options
+* `localeStrings`: object, defaults to English strings (see `locale` parameter below), locale-specific strings for UI display
 
 `overwrite` is a boolean defaulting to `false` which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
 
