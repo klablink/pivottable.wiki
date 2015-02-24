@@ -1,4 +1,5 @@
 The input data is a set of **records** with **attributes** rather than rows with columns, as the pivot table output has rows and columns and having separate nomenclature keeps things from getting confusing.
+ and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), 
 
 ###CSV Files
 
@@ -45,7 +46,7 @@ One sub-array per record, the first sub-array contains the attribute names.
 
 ###Functions that call back
 
-The function will be called with a callback that takes two parameters: attribute name and value.
+The function will be called with a callback that takes an object as a parameter. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_function.html).
 
 	<script>
 		var input = function(callback) {
@@ -65,7 +66,7 @@ The function will be called with a callback that takes two parameters: attribute
 
 ###jQuery References to Simple Tables
 
-If there exists in the DOM a table with a `thead` and `tbody` then a jQuery reference to that table will be accepted as input. Attribute names are assumed to be in `th` elements in `thead` and values are assumed to be in `td` elements in `tbody`.
+If there exists in the DOM a table with a `thead` and `tbody` then a jQuery reference to that table will be accepted as input. Attribute names are assumed to be in `th` elements in `thead` and values are assumed to be in `td` elements in `tbody`. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html).
 
 	<script>
 		var input = $("#input");
