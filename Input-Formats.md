@@ -1,5 +1,4 @@
 The input data is a set of **records** with **attributes** rather than rows with columns, as the pivot table output has rows and columns and having separate nomenclature keeps things from getting confusing.
- and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), 
 
 ###CSV Files
 
@@ -13,7 +12,7 @@ Two demos of this can be found here: [loading a CSV file from a server](http://n
 
 ###Arrays of objects
 
-One object per record, the object's keys are the attribute names.
+One object per record, the object's keys are the attribute names. See [example](http://nicolas.kruchten.com/pivottable/examples/simple.html).
 
 	<script>
 		var input = [
