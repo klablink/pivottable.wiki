@@ -9,7 +9,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Subtotals in built-in Table Renderer](#optionally-collapsable-subtotals-in-built-in-table-renderer)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
-* [Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers](#pie-charts-and-scatterplots-in-the-google-chart-renderers)
+* [Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers](#pie-charts-scatterplots-geo-charts-in-the-google-chart-renderers)
 
 ### Multiple Aggregators in the UI and Renderers
 
