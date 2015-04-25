@@ -81,7 +81,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Question**: PivotTable.js ships with supported Google Charts and D3/C3 renderers, but there are many other visualization systems out there. How can I use/are there plans to support my favourite visualization system?
 
-**Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3 renderers as a starting point to creating your own. That said, there is now a stub C3 renderer, with a [demo](http://nicolas.kruchten.com/pivottable/examples/c3.html)
+**Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3/C3 renderers as a starting point to creating your own.
 
 ### Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers
 
