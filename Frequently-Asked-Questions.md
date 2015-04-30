@@ -9,7 +9,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Subtotals in built-in Table Renderer](#optionally-collapsable-subtotals-in-built-in-table-renderer)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
-* [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers
+* [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
 
 ### Multiple Aggregators in the UI and Renderers
 
