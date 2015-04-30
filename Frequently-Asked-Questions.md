@@ -83,10 +83,10 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3/C3 renderers as a starting point to creating your own.
 
-### Pie Charts, Scatterplots, Geo Charts in the Google Chart renderers
+### Pie Charts in the chart renderers
 
-**Related Issues**: [#66](../issues/66), [#160](../issues/160), [#188](../pull/188)
+**Related Issues**: [#66](../issues/66), [#188](../pull/188)
 
-**Question**: Why aren't Pie Charts, Scatterplots, Maps or the other Google Chart plot types included in the Google Chart renderers?
+**Question**: Why aren't Pie Charts included in the chart renderers?
 
-**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included. Scatterplots are not a good fit for the 'shape' of data produced by a Pivot Table (see [my reply to this Issue](../issues/160#issuecomment-41472213)). Geo charts are also not a good fit for the output of this library
+**Current answer**: Pie Charts give wrong/misleading output if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included.
