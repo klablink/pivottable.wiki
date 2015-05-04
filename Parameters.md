@@ -78,7 +78,7 @@ A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields t
 * `onRefresh`: function, called upon renderer refresh with an object representing the current UI settings
 * `menuLimit`: integer, defaults to 50, maximum number of values to list in the double-click menu
 * `autoSortUnusedAttrs`: boolean, defaults to false, controls whether or not unused attributes are kept sorted in the UI
-* `unusedAttrsVertical`: boolean, defaults to false, controls whether or not unused attributes are shown vertically instead of the default which is horizontally
+* `unusedAttrsVertical`: boolean or numeric, defaults to 85, controls whether or not unused attributes are shown vertically instead of the default which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default) then if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically.
 * `rendererOptions`: object, defaults to null, passed through to renderer as options
 * `localeStrings`: object, defaults to English strings (see `locale` parameter below), locale-specific strings for UI display
 
