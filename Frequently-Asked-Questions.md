@@ -85,6 +85,8 @@ Sorting by cell-values is not currently possible with the built-in Table Rendere
 
 **Current answer**: It is not a stated goal of this project to support every visualization library, but rather to structure the input for such libraries, so if you really want to use a specific visualization system, your best bet is to use the Google Chart or D3/C3 renderers as a starting point to creating your own.
 
+I chose Google Charts initially because it was the only library available at that time that supported line/bar/stacked charts with basically identical input formats and provided decent tooltip and legend support. I added C3 support because that library met the above requirements, while being self-hostable (you don't need to request the javascript from Google).
+
 ### Pie Charts in the chart renderers
 
 **Related Issues**: [#66](../issues/66), [#188](../pull/188)
