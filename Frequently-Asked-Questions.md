@@ -1,6 +1,6 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
 
-* [Multiple Aggregators in the UI and Renderers](#multiple-aggregators-in-the-ui-and-renderers)
+* [Multiple Aggregators in the UI and Renderers](#multi)
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
 * [Server-side integration](#server-side-integration)
 * [Input Data Size](#input-data-size)
