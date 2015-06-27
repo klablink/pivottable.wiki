@@ -38,49 +38,55 @@ A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields t
 
 ##`pivot(input [,options])`
 
-`pivot` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
+`pivot()` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
 
 `input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
 
 `options` is an object with the following keys:
 
-* `rows`: array of attribute names to use as rows *(defaults to `[]`)*
-* `cols`: array of attribute names for use as columns *(defaults to `[]`)*
-* `aggregator`: constructor for an object which will aggregate results per cell *(defaults to `count()`)* (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
-* `renderer`: function to generate output from pivot data structure (defaults to simple table) see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers)
-* `derivedAttributes`: object to define derived attributes *(defaults to `{}`)* (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
-* `filter`: function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise *(defaults to returning `true` for all records)*
-* `sorters`: function which is called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
-* `rendererOptions`: object passed through to renderer as options
-* `localeStrings`: locale-specific strings for error messages
+Key  | Type | Default value | Description
+---- | ---- | ------------- | -----------
+`rows`  | array of strings | [] | array of attribute names to use as rows
+`cols` | array of strings | [] | array of attribute names for use as columns
+`aggregator` | function | `count()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
+`renderer` | function | `table()` | function to generate output from pivot data structure (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
+`derivedAttributes` | object | {} | object to define derived attributes(see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
+`filter` | function | `function(){return true;}` | function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise
+`sorters` | function | `function(){}` |  function which is called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
+`rendererOptions` | object | {} | object passed through to renderer as options
+`localeStrings` | object | `en` strings | locale-specific strings for error messages (see `locale` parameter below)
+
 
 
 ##`pivotUI(input [,options [,overwrite [,locale]]])`
 
-`pivotUI` will essentiall draw a UI and then call `pivot`. It will call `pivot` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
+`pivotUI()` will draw a UI and then call `pivot()`. It will call `pivot()` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
 
 `input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
 
 `options` is an object with the following keys:
 
-* `renderers`: dictionary of rendering functions *(defaulting with various table renderers)* (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
-* `aggregators`: dictionary of generators for aggregation functions in dropdown *(defaults to common aggregators)* (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
-* `rows`: array of strings, attribute names to prepopulate in row area  *(default is `[]`)*
-* `cols`: array of strings,  attribute names to prepopulate in cols area *(default is `[]`)*
-* `vals`: array of strings,  attribute names to prepopulate in vals area *(default is `[]`)* (gets passed to aggregator generating function)
-* `aggregatorName`: string, aggregator to prepopulate in dropdown i.e. key to `aggregators` object *(default is first key in `aggregators`)*
-* `rendererName`: string, renderer to prepopulate in dropdown, i.e key to `renderers` object *(default is first key in `renderers`)*
-* `derivedAttributes`: object, defines derived attributes *(default is `{}`)* (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
-* `filter`: function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise *(defaults to returning `true` for all records)*
-* `exclusions`: object whose keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering; used to prepopulate the filter menus that appear on double-click *(defaults to `{}`)*
-* `hiddenAttributes`: array of strings, contains attribute names to omit from the UI *(defaults to `[]`)*
-* `sorters`: function which is called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
-* `onRefresh`: function, called upon renderer refresh with an object representing the current UI settings
-* `menuLimit`: integer, maximum number of values to list in the double-click menu *(defaults to 50)*
-* `autoSortUnusedAttrs`: boolean, controls whether or not unused attributes are kept sorted in the UI *(defaults to `false`)*
-* `unusedAttrsVertical`: boolean or numeric, controls whether or not unused attributes are shown vertically instead of the default which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default) then if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically *(defaults to 85)*
-* `rendererOptions`: object, passed through to renderer as options *(defaults to `null`)*
-* `localeStrings`: object, locale-specific strings for UI display *(defaults to English strings; see `locale` parameter below)*
+Key  | Type | Default value | Description
+---- | ---- | ------------- | -----------
+`renderers` | object | (various renderers) | dictionary of rendering functions (see [documentation](https://githubom/nicolaskruchten/pivottable/wiki/Renderers))
+`aggregators` | object | (common aggregators) | dictionary of generators for aggregation functions in dropdown (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
+`rows` | array of strings | [] | attribute names to prepopulate in row area
+`cols` | array of strings | [] | attribute names to prepopulate in cols area
+`vals` | array of strings | [] | attribute names to prepopulate in vals area (gets passed to aggregator nerating function)
+`aggregatorName` | string | first key in `aggregators` | aggregator to prepopulate in dropdown i.e. key to `aggregators` object 
+`rendererName` | string | first key in `renderers` | renderer to prepopulate in dropdown, i.e key to `renderers` object
+`derivedAttributes` | object | {} | defines derived attributes (see [documentation](https://github.m/nicolaskruchten/pivottable/wiki/Derived-Attributes))
+`filter` | function | `function(){return true;}` | function called on each record, returns `false` if the record is to be excluded from the input before rendering or `ue` otherwise 
+`exclusions` | object | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to exclude om rendering; used to prepopulate the filter menus that appear on double-click
+`hiddenAttributes` | array of strings | [] |  contains attribute names to omit from the UI
+`sorters` | function | `function(){}` | function which is called with an attribute name and can return a function which can be used as an argument to `array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" plementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.m/pivottable/examples/montreal_2014.html).
+`onRefresh` | function | `function(){}` | called upon renderer refresh with an object representing the current UI settings
+`menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
+`autoSortUnusedAttrs` | boolean | false | controls whether or not unused attributes are kept sorted in the UI
+`unusedAttrsVertical` | boolean or integer | 85 | controls whether or not unused attributes are shown vertically instead of the fault which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default)hen if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically
+`rendererOptions` | object | {} | passed through to renderer as options
+`localeStrings` | object | `en` strings | locale-specific strings for UI display (see `locale` parameter below)
+
 
 `overwrite` is a boolean defaulting to `false` which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
 
