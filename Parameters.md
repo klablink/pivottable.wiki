@@ -49,10 +49,10 @@ Key  | Type | Default value | Description
 `rows`  | array of strings | [] | array of attribute names to use as rows
 `cols` | array of strings | [] | array of attribute names for use as columns
 `aggregator` | function | `count()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
-`renderer` | function | `table()` | function to generate output from pivot data structure (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
-`derivedAttributes` | object of functions | {} | object to define derived attributes(see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
-`filter` | function | `function(){return true;}` | function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise
-`sorters` | function | `function(){}` |  function which is called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
+`renderer` | function | `table()` | generates output from pivot data structure (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
+`derivedAttributes` | object of functions | {} | object to define derived attributes (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
+`filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise
+`sorters` | function | `function(){}` |  called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
 `rendererOptions` | object | {} | object passed through to renderer as options
 `localeStrings` | object | `en` strings | locale-specific strings for error messages (see `locale` parameter below)
 
@@ -76,10 +76,11 @@ Key  | Type | Default value | Description
 `aggregatorName` | string | first key in `aggregators` | aggregator to prepopulate in dropdown i.e. key to `aggregators` object 
 `rendererName` | string | first key in `renderers` | renderer to prepopulate in dropdown, i.e key to `renderers` object
 `derivedAttributes` | object of functions | {} | defines derived attributes (see [documentation](https://github.m/nicolaskruchten/pivottable/wiki/Derived-Attributes))
-`filter` | function | `function(){return true;}` | function called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise 
-`exclusions` | object of arrays | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to exclude om rendering; used to prepopulate the filter menus that appear on double-click
+`filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise 
+`inclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to include in rendering; used to prepopulate the filter menus that appear on double-click (overrides `exclusions` below)
+`exclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering; used to prepopulate the filter menus that appear on double-click
 `hiddenAttributes` | array of strings | [] |  contains attribute names to omit from the UI
-`sorters` | function | `function(){}` | function which is called with an attribute name and can return a function which can be used as an argument to `array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" plementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.m/pivottable/examples/montreal_2014.html).
+`sorters` | function | `function(){}` | called with an attribute name and can return a function which can be used as an argument to `array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" plementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.m/pivottable/examples/montreal_2014.html).
 `onRefresh` | function | `function(){}` | called upon renderer refresh with an object representing the current UI settings
 `menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
 `autoSortUnusedAttrs` | boolean | false | controls whether or not unused attributes are kept sorted in the UI
