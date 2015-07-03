@@ -75,12 +75,12 @@ Key  | Type | Default value | Description
 `vals` | array of strings | [] | attribute names to prepopulate in vals area (gets passed to aggregator generating function)
 `aggregatorName` | string | first key in `aggregators` | aggregator to prepopulate in dropdown i.e. key to `aggregators` object 
 `rendererName` | string | first key in `renderers` | renderer to prepopulate in dropdown, i.e key to `renderers` object
-`derivedAttributes` | object of functions | {} | defines derived attributes (see [documentation](https://github.m/nicolaskruchten/pivottable/wiki/Derived-Attributes))
+`derivedAttributes` | object of functions | {} | defines derived attributes (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 `filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise 
 `inclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to include in rendering; used to prepopulate the filter menus that appear on double-click (overrides `exclusions` below)
 `exclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering; used to prepopulate the filter menus that appear on double-click
 `hiddenAttributes` | array of strings | [] |  contains attribute names to omit from the UI
-`sorters` | function | `function(){}` | called with an attribute name and can return a function which can be used as an argument to `array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" plementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.m/pivottable/examples/montreal_2014.html).
+`sorters` | function | `function(){}` | called with an attribute name and can return a function which can be used as an argument to `array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" plementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
 `onRefresh` | function | `function(){}` | called upon renderer refresh with an object representing the current UI settings
 `menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
 `autoSortUnusedAttrs` | boolean | false | controls whether or not unused attributes are kept sorted in the UI
