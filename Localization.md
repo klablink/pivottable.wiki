@@ -1,3 +1,5 @@
+**What does "localization" mean?** Localization is the process of customizing the display of information for a particular context: translating labels to a particular language and tweaking the display of numbers to fit a particular convention (national, currency, scientific etc).
+
 By default, PivotTable.js renders a UI with English-language string constants, and all of the default number-formatting follows US conventions (i.e. `,` as the thousands separator, `.` as the decimal separator). Like almost everything else with this library, however, this is overrideable.
 
 The object found at `$.pivotUtilities.locales` contains locale-specific aggregators, renderers and locale-strings. By default the only entry is in this array is under the key `en`. The `locale` parameter to `pivotUI()` (see [[Parameters]]) controls which locale is used, and the default value is `en`. The net effect of this is that the *default* aggregators, renderers and locale-strings are in the `en` locale, although they remain overridable.
