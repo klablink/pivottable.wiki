@@ -1,4 +1,4 @@
-## `aggregator` parameter to `pivot()`
+## `pivot()`: `aggregator` parameter
 
 The `aggregator` parameter of the `pivot()` function defines what will end up in the cells of the pivot table. It needs to be a function which gets called once per cell in the pivot table and returns an object with the following keys:
 
@@ -24,9 +24,9 @@ var count = function(data, rowKey, colKey) {
 };
 </pre>
 
-## `aggregators` parameter to `pivotUI()`
+## `pivotUI()`: `aggregators` and `aggregatorName` parameters
 
-The `aggregators` parameter of the `pivotUI()` function, despite its similar name to the entity above, is actually a dictionary of functions which can used to *generate* an `aggregator` parameter for the `pivot()` function. The values of the `aggregators` dictionary need to be functions which take as an argument an array of attribute-names (which the user can specify in the UI thanks to the `numInputs` parameter), and which returns a function consumable by `pivot()` as an `aggregator` parameter.
+The `aggregators` parameter of the `pivotUI()` function (*note the `s`!*), despite its similar name to the entity above, is actually a dictionary of functions which can used to *generate* an `aggregator` parameter for the `pivot()` function. The aggregator which will be used by default is the first one in the dictionary or the one denoted by the `aggregatorName` parameter. The values of the `aggregators` dictionary need to be functions which take as an argument an array of attribute-names (which the user can specify in the UI thanks to the `numInputs` parameter), and which returns a function consumable by `pivot()` as an `aggregator` parameter.
 
 Here is an example of an aggregator-generating function "countUnique", which can generate an aggregator which will count the number of unique values of the given attribute for records which match the cell. Note that the return value is very similar to the function above, save that it 'closes over' the variable `attribute`:
 
