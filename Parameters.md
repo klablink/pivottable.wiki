@@ -68,12 +68,12 @@ Key  | Type | Default value | Description
 
 Key  | Type | Default value | Description
 ---- | ---- | ------------- | -----------
-`renderers` | object of functions | (various renderers) | dictionary of rendering functions (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
-`aggregators` | object of functions | (common aggregators) | dictionary of generators for aggregation functions in dropdown (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
 `rows` | array of strings | [] | attribute names to prepopulate in row area
 `cols` | array of strings | [] | attribute names to prepopulate in cols area
 `vals` | array of strings | [] | attribute names to prepopulate in vals area (gets passed to aggregator generating function)
+`aggregators` | object of functions | (common aggregators) | dictionary of generators for aggregation functions in dropdown (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
 `aggregatorName` | string | first key in `aggregators` | aggregator to prepopulate in dropdown i.e. key to `aggregators` object 
+`renderers` | object of functions | (various renderers) | dictionary of rendering functions (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 `rendererName` | string | first key in `renderers` | renderer to prepopulate in dropdown, i.e key to `renderers` object
 `derivedAttributes` | object of functions | {} | defines derived attributes (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 `filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise 
