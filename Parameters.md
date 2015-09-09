@@ -81,7 +81,7 @@ Key  | Type | Default value | Description
 `exclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering; used to prepopulate the filter menus that appear on double-click
 `hiddenAttributes` | array of strings | [] |  contains attribute names to omit from the UI
 `sorters` | function | `function(){}` | called with an attribute name and can return a function which can be used as an argument to `array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
-`onRefresh` | function | `function(){}` | called upon renderer refresh with an object representing the current UI settings
+`onRefresh` | function | `function(){}` | called upon renderer refresh with an object representing the current UI settings (see [example](http://nicolas.kruchten.com/pivottable/examples/onrefresh.html))
 `menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
 `autoSortUnusedAttrs` | boolean | false | controls whether or not unused attributes are kept sorted in the UI
 `unusedAttrsVertical` | boolean or integer | 85 | controls whether or not unused attributes are shown vertically instead of the default which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default) then if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically
