@@ -1,12 +1,18 @@
 Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/new) to get added to this page!
 
+### [rpivotTable](https://github.com/smartinsightsfromdata/rpivotTable)
+### [pivottablejs python module for Jupyter](https://pypi.python.org/pypi/pivottablejs)
+### [Plugin for Qlik Sense](https://community.qlik.com/docs/DOC-7124)
+### [Plugin for Oracle Apex](http://ora-00001.blogspot.com.br/2013/10/pivot-table-plugin-for-apex.html)
 ### [Nicolas Kruchten](http://nicolas.kruchten.com)
 ### [Datacratic](http://datacratic.com)
-### [Plugin for Oracle Apex](http://ora-00001.blogspot.com.br/2013/10/pivot-table-plugin-for-apex.html)
-### [rpivotTable](https://github.com/smartinsightsfromdata/rpivotTable)
 ### [Metric Insights](http://metricinsights.com)
+### [Alteryx](http://www.alteryx.com/)
 ### [Javascript Pivot Table for ASP.NET](http://www.nrecosite.com/pivot_table_aspnet.aspx)
 ### [Semantic Tool](http://www.semantictool.net/)
+### [Pivotizer Chrome Plugin](https://chrome.google.com/webstore/detail/pivotizer/biolnjfgnphnbhifmckdolhgmiagipgo?hl=pt-BR)
+### [Redmine plugin](https://github.com/deecay/redmine_pivot_table)
+### [Yet Another Sparql Resultset GUI](http://yasr.yasgui.org/)
 ### [¿Dónde juegan? World Cup visualization](http://gabitoju.uy/datalab/wc2014_players.html)
 ### [busYtimesheet](http://www.busytimesheet.com)
 
