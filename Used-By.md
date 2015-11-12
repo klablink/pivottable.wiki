@@ -14,6 +14,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 ### [Redmine plugin](https://github.com/deecay/redmine_pivot_table)
 ### [Yet Another Sparql Resultset GUI](http://yasr.yasgui.org/)
 ### [¿Dónde juegan? World Cup visualization](http://gabitoju.uy/datalab/wc2014_players.html)
+### [researchanalysis.com](http://researchanalysis.com)
 ### [busYtimesheet](http://www.busytimesheet.com)
 
 ![busYtimesheet](https://f.cloud.github.com/assets/203523/1932595/1a64b99a-7ece-11e3-9866-255185cf43f2.png)
