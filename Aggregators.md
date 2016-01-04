@@ -19,7 +19,6 @@ var count = function(data, rowKey, colKey) {
     push: function(record) { this.count++; },
     value: function() { return this.count; },
     format: function(x) { return x; },
-    label: "Count"
  };
 };
 </pre>
