@@ -51,7 +51,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Current answer**:  PivotTable.js today sorts column and row headers using an overrideable 'natural sort' so it will sort letters and numbers intuitively. 
 
-Sorting by cell-values is not currently possible with the built-in Table Renderer. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
+Sorting by cell-values is not currently possible with the built-in Table Renderer. It's very hard to implement due to colspans and rowspans when you have more than one attribute in the `cols` or `rows` position. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
 
 ### Drilldown in built-in Table Renderer
 
