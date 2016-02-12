@@ -5,9 +5,9 @@ The input data is a set of **records** with **attributes** rather than rows with
 PivotTable.js can consume the output of [jquery-csv](https://code.google.com/p/jquery-csv/)
 
 ```html
-<script>
-   var input = $.csv.toArrays(csvString);
-</script>
+    <script>
+         var input = $.csv.toArrays(csvString);
+    </script>
 ```
 
 Two demos of this can be found here: [loading a CSV file from a server](http://nicolas.kruchten.com/pivottable/examples/mps_csv.html) and [loading a CSV file from your local machine without uploading to a server](http://nicolas.kruchten.com/pivottable/examples/local.html)
@@ -38,6 +38,7 @@ One object per record, the object's keys are the attribute names. See [example](
 
 One sub-array per record, the first sub-array contains the attribute names.
 
+```html
 	<script>
 		var input = [
 			["attr1", "attr2"],
@@ -46,11 +47,13 @@ One sub-array per record, the first sub-array contains the attribute names.
 			//...
 		];
 	</script>
+```
 
 ###Functions that call back
 
 The function will be called with a callback that takes an object as a parameter. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_function.html).
 
+```html
 	<script>
 		var input = function(callback) {
 			callback({
@@ -66,11 +69,13 @@ The function will be called with a callback that takes an object as a parameter.
 			//...
 		};
 	</script>
+```
 
 ###jQuery References to Simple Tables
 
 If there exists in the DOM a table with a `thead` and `tbody` then a jQuery reference to that table will be accepted as input. Attribute names are assumed to be in `th` elements in `thead` and values are assumed to be in `td` elements in `tbody`. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html).
 
+```html
 	<script>
 		var input = $("#input");
 	</script>
@@ -95,3 +100,4 @@ If there exists in the DOM a table with a `thead` and `tbody` then a jQuery refe
 				<!-- etc... -->
 		</tbody>
 	</table>
+```
