@@ -11,7 +11,7 @@ Aggregator functions receive 3 parameters: a `PivotData` object, a `rowKey` and 
 
 Here is an example aggregator "count", which will just return the number of records which match the cell:
 
-<pre>
+```javascript
 var count = function(data, rowKey, colKey) {
   return {
     count: 0,
@@ -20,7 +20,7 @@ var count = function(data, rowKey, colKey) {
     format: function(x) { return x; },
  };
 };
-</pre>
+```
 
 ## `pivotUI()`: `aggregators` and `aggregatorName` parameters
 
@@ -28,7 +28,7 @@ The `aggregators` parameter of the `pivotUI()` function (*note the `s`!*), despi
 
 Here is an example of an aggregator-generating function "countUnique", which can generate an aggregator which will count the number of unique values of the given attribute for records which match the cell. Note that the return value is very similar to the function above, save that it 'closes over' the variable `attribute`:
 
-<pre>
+```javascript
 var countUnique = function(attributeArray) {
   var attribute = attributeArray[0];
   return function(data, rowKey, colKey) {
@@ -46,8 +46,7 @@ var countUnique = function(attributeArray) {
     };
   };
 }
-
-</pre>
+```
 
 ##Writing your own aggregators
 
@@ -55,7 +54,7 @@ If you are using PivotTable.js in a context where you already know the attribute
 
 As an example, let's say you are using PivotTable.js to generate summary tables for  data which has a `trials` attribute and a `successes` attribute and you know that your users will care a lot about the success rate, which is defined as the sum of successes over the sum of trials. You could therefore create an aggregator-generating function to pass into `pivotUI()` in the `aggregators` dictionary defined as follows:
 
-<pre>
+```javascript
 var successRate = function() {
   return function() {
     return {
@@ -75,7 +74,7 @@ var successRate = function() {
     };
   };
 };
-</pre>
+```
 
 ##Built-in Aggregators and Aggregator Templates
 
@@ -83,30 +82,30 @@ Some built-in aggregator generators are available under `$.pivotUtilities.aggreg
 
 For example, calculating the sort of rate above is pretty common, so PivotTable.js already includes a `sumOverSum` aggregator template that you can wrap for this purpose, like this:
 
-<pre>
+```javascript
 var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
 var successRate = function() { return sumOverSum()(["successes", "trials"]); }
-</pre>
+```
 
 The careful reader will note an extra set of parentheses in the snippet above: `sumOverSum()(["successes", "trials"])`. This is where you can pass in extra parameters to the template, most usefully a custom output formatting function. If you are writing a 'language pack' for [[Localization]] purposes, this is where you can specify your thousands and decimal separators etc. Additionally, if you are creating an aggregator you know will be used for percentages, you can add `%` as a suffix, or if you know the aggregator operates on currencies, you can prefix a `$` and put negative values in parentheses.
 
 The built-in `$.pivotUtilities.numberFormat` helper can be used to create formatters. For example let's say I wanted a `successRate` aggregator with French-style number formatting. I could use:
 
-<pre>
+```javascript
 var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
 var numberFormat = $.pivotUtilities.numberFormat;
 var frFormat = numberFormat({thousandsSep:" ", decimalSep:","});
 var successRate = function() { return sumOverSum(frFormat)(["successes", "trials"]); }
-</pre>
+```
 
 If you wanted an aggregator more like the built-in one where the user could specify which fields are "successes" and "trials", but still with French-style number formatting, then you would peel off one layer of function calls:
 
-<pre>
+```javascript
 var sumOverSum = $.pivotUtilities.aggregatorTemplates.sumOverSum;
 var numberFormat = $.pivotUtilities.numberFormat;
 var frFormat = numberFormat({thousandsSep:" ", decimalSep:","});
 var frenchSumOverSum = sumOverSum(frFormat);
-</pre>
+```
 
 
 Note that if you wanted to use define a `successRate` similar to above to use as an `aggregator` parameter to `pivot()` rather than `pivotUI()`, you would not need to wrap it in a extra function call, you would just pass `sumOverSum()(["successes", "trials"])` as the aggregator parameter.
