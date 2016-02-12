@@ -4,16 +4,18 @@ Despite the fact that this is described as a Javascript library, it's actually w
 
 Once you've loaded jQuery and pivot.js, this code ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple.html)):
 
-	$("#output").pivot(
-	    [
-	        {color: "blue", shape: "circle"},
-	        {color: "red", shape: "triangle"}
-	    ],
-	    {
-	        rows: ["color"],
-	        cols: ["shape"]
-	    }
-	);
+```javascript
+$("#output").pivot(
+    [
+        {color: "blue", shape: "circle"},
+        {color: "red", shape: "triangle"}
+    ],
+    {
+        rows: ["color"],
+        cols: ["shape"]
+    }
+);
+```
 
 appends this table to `$("#output")` (the default, *overridable* behaviour is to populate the table cells with counts):
 
@@ -21,16 +23,18 @@ appends this table to `$("#output")` (the default, *overridable* behaviour is to
 
 A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)). **Note** that `pivot()` and `pivotUI()` take different parameters in general, even though in this case we can pass the same parameters to both.
 
-	$("#output").pivotUI(
-	    [
-	        {color: "blue", shape: "circle"},
-	        {color: "red", shape: "triangle"}
-	    ],
-	    {
-	        rows: ["color"],
-	        cols: ["shape"]
-	    }
-	);
+```javascript
+$("#output").pivotUI(
+    [
+        {color: "blue", shape: "circle"},
+        {color: "red", shape: "triangle"}
+    ],
+    {
+        rows: ["color"],
+        cols: ["shape"]
+    }
+);
+```
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple_ui.png)
 
