@@ -2,11 +2,11 @@ The `derivedAttributes` parameter to both `pivot()` and `pivotUI()` can be used 
 
 Here is the source for a very simple deriver, which will look for an existing attribute called `Age` and return the decade that age belongs to:
 
-<pre>
+```javascript
 var ageBinDeriver = function(record) {
   return record.Age - record.Age % 10;
 }
-</pre>
+```
 
 ##Built-in derivers
 
@@ -14,15 +14,15 @@ Some built-in deriver generators are available under `$.pivotUtilities.derivers`
 
 As it happens, 'binning' high-cardinality attributes like age into lower-cardinality buckets is a pretty frequent use-case, so PivotTable.js actually provides a helper to do the above:
 
-<pre>
+```javascript
 var ageBinDeriver = $.pivotUtilities.derivers.bin("Age", 10);
-</pre>
+```
 
 Another frequently-encountered use-case is to bin date or date-time values by day, hour, minute, week, month etc, so PivotTable.js provides a helper for that too:
 
-<pre>
+```javascript
 var monthAndDayDeriver = $.pivotUtilities.derivers.dateFormat("Name of Attribute", "%m/%d")
-</pre>
+```
 
 The second parameter interpolates as follows:
 
