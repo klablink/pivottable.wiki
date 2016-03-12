@@ -53,6 +53,7 @@ Key  | Type | Default value | Description
 `rows`  | array of strings | [] | array of attribute names to use as rows
 `cols` | array of strings | [] | array of attribute names for use as columns
 `aggregator` | function | `count()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
+`aggregatorName` | string | `"Count"`  | Name of the aggregator, used for display purposes in some renderers
 `renderer` | function | `table()` | generates output from pivot data structure (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 `derivedAttributes` | object of functions | {} | object to define derived attributes (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 `filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise
