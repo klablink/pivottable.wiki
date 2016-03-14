@@ -1,5 +1,6 @@
 Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
 
+* [Can't pass same parameters to `pivot()` and `pivotUI()`](#params)
 * [Multiple Aggregators in the UI and Renderers](#multi)
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
 * [Server-side integration](#server-side-integration)
@@ -11,6 +12,13 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
 * [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
 
+### <a name="params"> Can't pass same parameters to `pivot()` and `pivotUI()`
+
+**Related Issues**: [#456](https://github.com/nicolaskruchten/pivottable/issues/456), [#451](https://github.com/nicolaskruchten/pivottable/issues/451), [#446](https://github.com/nicolaskruchten/pivottable/issues/446)
+
+**Question**: Why can't I call `pivot()` with the same parameters as `pivotUI()` and vice versa?
+
+**Current answer**: These two functions do different things and so take different parameters. Specifically, `pivotUI()` takes `aggregators`/`renderers` *objects* and `aggregatorName`/`rendererName` keys, because it must display a list of aggregators and renderers in its UI. `pivot()` on the other hand takes `aggregator`/`renderer` *functions* in order to generate its output. `pivot()` also takes an `aggregatorName` parameter but this is used only as a label in certain renderers.
 ### <a name="multi"> Multiple Aggregators in the UI and Renderers
 
 **Related Issues**: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
