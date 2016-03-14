@@ -1,6 +1,6 @@
 There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()` (see below), both implemented as jQuery plugins, as well as a bunch of helpers and templates accessible via `$.pivotUtilities`.
 
-**Please note that `pivot()` and `pivotUI()` do not accept the same parameters**, and although certain sets of parameters will be parsed similarly by both, this is not generally true.
+**Please note that `pivot()` and `pivotUI()` do not accept the same parameters**, and although certain sets of parameters will be parsed similarly by both, this is not generally true. See the [FAQ](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions#params).
 
 Despite the fact that this is described as a Javascript library, it's actually written in [CoffeeScript](http://coffeescript.org). You can compile `pivot.coffee` into `pivot.js` with `coffee -c pivot.coffee` or you can use the precompiled JS file from the `examples` directory.
 
@@ -23,7 +23,7 @@ appends this table to `$("#output")` (the default, *overridable* behaviour is to
 
 ![image](http://nicolaskruchten.github.io/pivottable/images/simple.png)
 
-A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)). **Note** that `pivot()` and `pivotUI()` take different parameters in general, even though in this case we can pass the same parameters to both.
+A slight change to this code (calling `pivotUI()` instead of `pivot()`) yields the same table with a drag'n'drop UI around it, so long as you've imported jQueryUI ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple_ui.html)). **Note** that `pivot()` and `pivotUI()` take different parameters in general, even though in this case we can pass the same parameters to both. See the [FAQ](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions#params).
 
 ```javascript
 $("#output").pivotUI(
