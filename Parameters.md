@@ -1,5 +1,7 @@
 There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()` (see below), both implemented as jQuery plugins, as well as a bunch of helpers and templates accessible via `$.pivotUtilities`.
 
+**Please note that `pivot()` and `pivotUI()` do not accept the same parameters**, and although certain sets of parameters will be parsed similarly by both, this is not generally true.
+
 Despite the fact that this is described as a Javascript library, it's actually written in [CoffeeScript](http://coffeescript.org). You can compile `pivot.coffee` into `pivot.js` with `coffee -c pivot.coffee` or you can use the precompiled JS file from the `examples` directory.
 
 Once you've loaded jQuery and pivot.js, this code ([demo](http://nicolaskruchten.github.io/pivottable/examples/simple.html)):
