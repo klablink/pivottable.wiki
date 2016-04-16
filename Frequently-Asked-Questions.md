@@ -5,6 +5,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
 * [Server-side integration](#server-side-integration)
 * [Input Data Size](#input-data-size)
+* [Pagination in built-in Table Renderer](#pagination)
 * [Sorting in built-in Table Renderer](#sorting-in-built-in-table-renderer)
 * [Drilldown in built-in Table Renderer](#drilldown-in-built-in-table-renderer)
 * [Subtotals in built-in Table Renderer](#optionally-collapsable-subtotals-in-built-in-table-renderer)
@@ -18,7 +19,11 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Question**: Why can't I call `pivot()` with the same parameters as `pivotUI()` and vice versa?
 
-**Current answer**: These two functions do different things and so take different parameters. Specifically, `pivotUI()` takes `aggregators`/`renderers` *objects* and `aggregatorName`/`rendererName` keys, because it must display a list of aggregators and renderers in its UI. `pivot()` on the other hand takes `aggregator`/`renderer` *functions* in order to generate its output. `pivot()` also takes an `aggregatorName` parameter but this is used only as a label in certain renderers.
+**Current answer**: These two functions do different things and so take different parameters. 
+
+* `pivotUI()` takes `aggregators`/`renderers` *objects* and `aggregatorName`/`rendererName` *keys*, because it must display a list of aggregators and renderers in its UI, while pre-loading with a specific aggregator and renderer. 
+* `pivot()` on the other hand takes a pair of `aggregator`/`renderer` *functions* in order to generate its output. (`pivot()` also takes an `aggregatorName` parameter but this is used only as a label in certain renderers.)
+
 ### <a name="multi"> Multiple Aggregators in the UI and Renderers
 
 **Related Issues**: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
@@ -50,6 +55,15 @@ Some issues/questions come up more than once and I'll try to pull together some 
 **Question**: How big can the input data be?
 
 **Current answer**: the best answer so far is "try it and see", as the performance of the system will depend on the machine/browser being used, the exact nature of the aggregators etc. It's proven difficult to give rules of thumb for estimating what will work well beyond 100,000 records, but certainly up to that point results seem satisfactory for most applications.
+
+
+### <a name="pagination"> Pagination in the Table Renderer
+
+**Related Issues**: [#476](https://github.com/nicolaskruchten/pivottable/issues/476), [#477](https://github.com/nicolaskruchten/pivottable/issues/477), [#286](https://github.com/nicolaskruchten/pivottable/issues/286)
+
+**Question**: Can I paginate the results in the built-in table renderer?
+
+**Current answer**: This is not a supported feature of any built-in renderer. If you need this you will need to write your own renderer or apply a jQuery transformation to the output of the built-in ones using another library.
 
 ### Sorting in built-in Table Renderer
 
