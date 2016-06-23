@@ -104,7 +104,7 @@ Sorting by cell-values is not currently possible with the built-in Table Rendere
 
 **Current answer**: The built-in Table Renderer doesn't support subtotals. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
 
-### <a name="heatmap-colour-scale"> Heatmap Colour Scale
+### <a name="heatmap-colour-scale">Heatmap Colour Scale
 
 **Related Issues**: [#496](../issues/496), [#449](../issues/449), [#433](../issues/433), [#338](../issues/338)
 
