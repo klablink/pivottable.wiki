@@ -5,6 +5,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
 * [Server-side integration](#server-side-integration)
 * [Input Data Size](#input-data-size)
+* [Hiding Totals in built-in Table Renderer](#totals)
 * [Pagination in built-in Table Renderer](#pagination)
 * [Sorting in built-in Table Renderer](#sorting-in-built-in-table-renderer)
 * [Drilldown in built-in Table Renderer](#drilldown-in-built-in-table-renderer)
@@ -57,6 +58,17 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Current answer**: the best answer so far is "try it and see", as the performance of the system will depend on the machine/browser being used, the exact nature of the aggregators etc. It's proven difficult to give rules of thumb for estimating what will work well beyond 100,000 records, but certainly up to that point results seem satisfactory for most applications.
 
+### <a name="totals"> Hiding Totals in the Table Renderer
+
+**Related Issues**: [#500](../issues/500), [#445](../issues/445), [#382](../issues/382), [#255](../issues/255)
+
+**Question**: Can I hide the totals in the built-in table renderer?
+
+**Current answer**: Yes, with the following CSS.
+
+```css
+.pvtTotal, .pvtTotalLabel, .pvtGrandTotal {display: none}
+```
 
 ### <a name="pagination"> Pagination in the Table Renderer
 
