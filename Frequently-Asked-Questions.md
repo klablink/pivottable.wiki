@@ -9,6 +9,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Sorting in built-in Table Renderer](#sorting-in-built-in-table-renderer)
 * [Drilldown in built-in Table Renderer](#drilldown-in-built-in-table-renderer)
 * [Subtotals in built-in Table Renderer](#optionally-collapsable-subtotals-in-built-in-table-renderer)
+* [Heatmap Colour Scale](#heatmap-colour-scale)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
 * [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
@@ -90,6 +91,14 @@ Sorting by cell-values is not currently possible with the built-in Table Rendere
 **Question**: How can I display subtotals in the built-in Table Renderer?
 
 **Current answer**: The built-in Table Renderer doesn't support subtotals. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+
+### <a name="heatmap-colour-scale"> Heatmap Colour Scale
+
+**Related Issues**: [#496](../issues/496), [#449](../issues/449), [#433](../issues/433), [#338](../issues/338)
+
+**Question**: How can I get a different colour scale than the default white-to-red?
+
+**Current answer**: You can use the `rendererOptions.heatmap.colourScaleGenerator` parameter to specify a custom colour scale. See the [Montreal Weather example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
 
 ### Exporting Renderer output to Excel or Images
 
