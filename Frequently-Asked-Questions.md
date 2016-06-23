@@ -9,13 +9,13 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Pagination in built-in Table Renderer](#pagination)
 * [Sorting in built-in Table Renderer](#sorting-in-built-in-table-renderer)
 * [Drilldown in built-in Table Renderer](#drilldown-in-built-in-table-renderer)
-* [Subtotals in built-in Table Renderer](#optionally-collapsable-subtotals-in-built-in-table-renderer)
+* [Subtotals in built-in Table Renderer](#subtotals-in-built-in-table-renderer)
 * [Heatmap Colour Scale](#heatmap-colour-scale)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
 * [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
 
-### <a name="params"> Can't pass same parameters to `pivot()` and `pivotUI()`
+### <a name="params">Can't pass same parameters to `pivot()` and `pivotUI()`
 
 **Related Issues**: [#456](https://github.com/nicolaskruchten/pivottable/issues/456), [#451](https://github.com/nicolaskruchten/pivottable/issues/451), [#446](https://github.com/nicolaskruchten/pivottable/issues/446)
 
@@ -26,7 +26,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * `pivotUI()` takes `aggregators`/`renderers` *objects* and `aggregatorName`/`rendererName` *keys*, because it must display a list of aggregators and renderers in its UI, while pre-loading with a specific aggregator and renderer. 
 * `pivot()` on the other hand takes a pair of `aggregator`/`renderer` *functions* in order to generate its output. (`pivot()` also takes an `aggregatorName` parameter but this is used only as a label in certain renderers.)
 
-### <a name="multi"> Multiple Aggregators in the UI and Renderers
+### <a name="multi">Multiple Aggregators in the UI and Renderers
 
 **Related Issues**: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
 
@@ -58,7 +58,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 
 **Current answer**: the best answer so far is "try it and see", as the performance of the system will depend on the machine/browser being used, the exact nature of the aggregators etc. It's proven difficult to give rules of thumb for estimating what will work well beyond 100,000 records, but certainly up to that point results seem satisfactory for most applications.
 
-### <a name="totals"> Hiding Totals in the Table Renderer
+### <a name="totals">Hiding Totals in the Table Renderer
 
 **Related Issues**: [#500](../issues/500), [#445](../issues/445), [#382](../issues/382), [#255](../issues/255)
 
@@ -70,7 +70,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 .pvtTotal, .pvtTotalLabel, .pvtGrandTotal {display: none}
 ```
 
-### <a name="pagination"> Pagination in the Table Renderer
+### <a name="pagination">Pagination in the Table Renderer
 
 **Related Issues**: [#476](https://github.com/nicolaskruchten/pivottable/issues/476), [#477](https://github.com/nicolaskruchten/pivottable/issues/477), [#286](https://github.com/nicolaskruchten/pivottable/issues/286)
 
@@ -96,7 +96,7 @@ Sorting by cell-values is not currently possible with the built-in Table Rendere
 
 **Current answer**: Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. . iIf you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
 
-### (Optionally Collapsable) Subtotals in built-in Table Renderer
+### Subtotals in built-in Table Renderer
 
 **Related Issues**: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
 
