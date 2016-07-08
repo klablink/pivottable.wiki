@@ -9,7 +9,7 @@ Some issues/questions come up more than once and I'll try to pull together some 
 * [Pagination in built-in Table Renderer](#pagination)
 * [Sorting in built-in Table Renderer](#sorting-in-built-in-table-renderer)
 * [Drilldown in built-in Table Renderer](#drilldown-in-built-in-table-renderer)
-* [Subtotals in built-in Table Renderer](#subtotals-in-built-in-table-renderer)
+* [Subtotals in built-in Table Renderer](#subtotals)
 * [Heatmap Colour Scale](#heatmap-colour-scale)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
@@ -96,7 +96,7 @@ Sorting by cell-values is not currently possible with the built-in Table Rendere
 
 **Current answer**: Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. . iIf you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
 
-### Subtotals with Expand/Collapse in built-in Table Renderer
+### <a name="subtotals">Subtotals with Expand/Collapse in built-in Table Renderer
 
 **Related Issues**: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
 
