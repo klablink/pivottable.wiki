@@ -96,13 +96,13 @@ Sorting by cell-values is not currently possible with the built-in Table Rendere
 
 **Current answer**: Some pivot table implementations allow you to 'drill down' or 'drill through' a given table cell to get more information about the records that that cell is summarizing. This isn't currently possible with the built-in Table Renderer but I'm studying the problem to come up with an elegant solution. . iIf you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point. There's also a third-party wrapper available here: http://www.nrecosite.com/pivot_table_aspnet.aspx
 
-### Subtotals in built-in Table Renderer
+### Subtotals with Expand/Collapse in built-in Table Renderer
 
 **Related Issues**: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
 
 **Question**: How can I display subtotals in the built-in Table Renderer?
 
-**Current answer**: The built-in Table Renderer doesn't support subtotals. If you need this feature you should implement your own custom Renderer using the built-in Table Renderer as a starting point.
+**Current answer**: The built-in Table Renderer doesn't support subtotals. However, the excellent [Subtotal.js plugin for this library](http://nagarajanchinnasamy.com/subtotal/examples/) provides a set of Renderers that do!
 
 ### <a name="heatmap-colour-scale">Heatmap Colour Scale
 
