@@ -1,5 +1,7 @@
 In addition to the built-in table, heatmap and table-barchart [[renderers]], PivotTable.js ships with a few optional extra renderers that add charting or TSV export support.
 
+You can also find third-party renderers such as [Subtotal.js](http://nagarajanchinnasamy.com/subtotal/examples/), [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS) and the [NReco extensions](http://www.nrecosite.com/pivot_table_aspnet.aspx)
+
 
 ## C3 Charts ([demo](http://nicolaskruchten.github.io/pivottable/examples/c3.html))
 
