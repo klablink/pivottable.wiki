@@ -3,6 +3,8 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 * [rpivotTable for RStudio](https://github.com/smartinsightsfromdata/rpivotTable)
 * [pivottablejs for Jupyter](https://pypi.python.org/pypi/pivottablejs)
 * [redash.io](http://redash.io/)
+* [WikiSuite](http://wikisuite.org/)
+* [Tiki Wiki](https://tiki.org)
 * [Javascript Pivot Table for ASP.NET](http://www.nrecosite.com/pivot_table_aspnet.aspx)
 * [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS)
 * [Plugin for Atom Editor](https://github.com/y-takey/atom-pivottable)
