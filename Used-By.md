@@ -8,6 +8,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 * [Javascript Pivot Table for ASP.NET](http://www.nrecosite.com/pivot_table_aspnet.aspx)
 * [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS)
 * [Subtotal.js plugin](http://nagarajanchinnasamy.com/subtotal/examples/)
+* [cloudcharts.io](http://cloudcharts.io)
 * [Plugin for Atom Editor](https://github.com/y-takey/atom-pivottable)
 * [Plugin for Qlik Sense](https://community.qlik.com/docs/DOC-7124)
 * [Plugin for Oracle Apex](http://ora-00001.blogspot.com.br/2013/10/pivot-table-plugin-for-apex.html)
