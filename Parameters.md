@@ -60,7 +60,7 @@ Key  | Type | Default value | Description
 `derivedAttributes` | object of functions | {} | object to define derived attributes (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes))
 `dataClass` | function | `$.pivotUtilities.PivotData` | Constructor for the data class to be built and passed to the Renderer (should be a subclass of the default)
 `filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise
-`sorters` | function | `function(){}` |  called with an attribute name and can return a function which can be used as an argument to `Array.sort` for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
+`sorters` | function | `function(){}` |  called with an attribute name and can return a [function which can be used as an argument to `array.sort`](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example 1](http://nicolas.kruchten.com/pivottable/examples/mps_agg.html) and [example 2](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
 `rendererOptions` | object | {} | object passed through to renderer as options
 `localeStrings` | object | `en` strings | locale-specific strings for error messages (see `locale` parameter below)
 
