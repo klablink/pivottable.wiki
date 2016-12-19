@@ -2,11 +2,18 @@ The input data is a set of **records** with **attributes** rather than rows with
 
 ###CSV Files
 
-PivotTable.js can consume the output of [jquery-csv](https://code.google.com/p/jquery-csv/)
+PivotTable.js can consume the output of [jquery-csv](https://code.google.com/p/jquery-csv/) or PapaParse
 
 ```html
 <script>
     var input = $.csv.toArrays(csvString);
+</script>
+
+<script>
+    Papa.parse("file.csv", { 
+        download: true, 
+        complete: function(parsed){ $("#output").pivotUI(parsed.data) } 
+    });
 </script>
 ```
 
@@ -15,6 +22,8 @@ Two demos of this can be found here: [loading a CSV file from a server](http://n
 ###Arrays of objects
 
 One object per record, the object's keys are the attribute names. See [example](http://nicolas.kruchten.com/pivottable/examples/simple.html).
+
+*Note*: missing attributes or attributes with a value of `null` are treated as if the value was the string `"null"`.
 
 ```html
 <script>
@@ -36,7 +45,7 @@ One object per record, the object's keys are the attribute names. See [example](
 
 ###Arrays of arrays
 
-One sub-array per record, the first sub-array contains the attribute names.
+One sub-array per record, the first sub-array contains the attribute names. If subsequent sub-arrays are shorter than the first one, the trailing values are treated as if they contained the string value `"null"`. If subsequent sub-arrays are longer than the first one, excess values are ignored.
 
 ```html
 <script>
@@ -52,6 +61,8 @@ One sub-array per record, the first sub-array contains the attribute names.
 ###Functions that call back
 
 The function will be called with a callback that takes an object as a parameter. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_function.html).
+
+*Note*: missing attributes or attributes with a value of `null` are treated as if the value was the string `"null"`.
 
 ```html
 <script>
