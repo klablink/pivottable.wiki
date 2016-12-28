@@ -42,7 +42,7 @@ $("#output").pivotUI(
 
 
 
-##`pivot(input [,options])`
+##`pivot(input [,options [,locale]])`
 
 `pivot()` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
 
@@ -64,6 +64,7 @@ Key  | Type | Default value | Description
 `rendererOptions` | object | {} | object passed through to renderer as options
 `localeStrings` | object | `en` strings | locale-specific strings for error messages (see `locale` parameter below)
 
+`locale` is a string defaulting to `en` which controls the *default* locale for things like number formatting and error messages. Regardless of this setting, you can still override the default aggregators (which control number formatting) and error message strings. If this is set to something other than `en` you will have to load a locale-specific 'language pack' which creates this locale object before calling `pivotUI()`. See [[Localization]] for more info.
 
 
 ##`pivotUI(input [,options [,overwrite [,locale]]])`
