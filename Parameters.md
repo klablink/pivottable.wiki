@@ -46,9 +46,11 @@ $("#output").pivotUI(
 
 `pivot()` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
 
-`input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
+* `input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
+* `options` is an object as described below.
+* `locale` is a string defaulting to `en` which controls the *default* locale for things like number formatting and error messages. Regardless of this setting, you can still override the default aggregators (which control number formatting) and error message strings. If this is set to something other than `en` you will have to load a locale-specific 'language pack' which creates this locale object before calling `pivotUI()`. See [[Localization]] for more info.
 
-`options` is an object with the following keys:
+### `options` object for `pivot()`
 
 Key  | Type | Default value | Description
 ---- | ---- | ------------- | -----------
@@ -64,16 +66,19 @@ Key  | Type | Default value | Description
 `rendererOptions` | object | {} | object passed through to renderer as options
 `localeStrings` | object | `en` strings | locale-specific strings for error messages (see `locale` parameter below)
 
-`locale` is a string defaulting to `en` which controls the *default* locale for things like number formatting and error messages. Regardless of this setting, you can still override the default aggregators (which control number formatting) and error message strings. If this is set to something other than `en` you will have to load a locale-specific 'language pack' which creates this locale object before calling `pivotUI()`. See [[Localization]] for more info.
 
 
 ##`pivotUI(input [,options [,overwrite [,locale]]])`
 
 `pivotUI()` will draw a UI and then call `pivot()`. It will call `pivot()` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
 
-`input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
+* `input` is an array of objects, an array of arrays, a function or a jQuery object referencing a table (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats) and examples: [array](http://nicolas.kruchten.com/pivottable/examples/simple.html), [function](http://nicolas.kruchten.com/pivottable/examples/simple_function.html), [table](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html)).
+* `options` is an object as described below.
+* `overwrite` is a boolean defaulting to `false` which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
+* `locale` is a string defaulting to `en` which controls the *default* locale for things like number formatting and error messages. Regardless of this setting, you can still override the default aggregators (which control number formatting) and error message strings. If this is set to something other than `en` you will have to load a locale-specific 'language pack' which creates this locale object before calling `pivotUI()`. See [[Localization]] for more info.
 
-`options` is an object with the following keys:
+
+### `options` object for `pivotUI()`
 
 Key  | Type | Default value | Description
 ---- | ---- | ------------- | -----------
@@ -97,8 +102,3 @@ Key  | Type | Default value | Description
 `unusedAttrsVertical` | boolean or integer | 85 | controls whether or not unused attributes are shown vertically instead of the default which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default) then if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically
 `rendererOptions` | object | {} | passed through to renderer as options
 `localeStrings` | object | `en` strings | locale-specific strings for UI display (see `locale` parameter below)
-
-
-`overwrite` is a boolean defaulting to `false` which controls what happens if this function is called repeatedly on the same element. If set to true, the options object overwrites the current state of the UI. If set to false, only the input data set changes, and the state of the UI remains the same, unless this is the first call, at which point the UI will be set to the options.
-
-`locale` is a string defaulting to `en` which controls the *default* locale for things like number formatting and error messages. Regardless of this setting, you can still override the default aggregators (which control number formatting) and error message strings. If this is set to something other than `en` you will have to load a locale-specific 'language pack' which creates this locale object before calling `pivotUI()`. See [[Localization]] for more info.
