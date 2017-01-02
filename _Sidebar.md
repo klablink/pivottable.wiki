@@ -1,3 +1,5 @@
+Table of Contents
+
 **[Frequently Asked Questions](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions)**
 
 **[Full Parameter Documentation](https://github.com/nicolaskruchten/pivottable/wiki/Parameters)**
