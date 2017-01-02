@@ -16,5 +16,6 @@ The `PivotData` object, which is passed into the renderer function, is the data 
 * `getAggregator(rowKey, colKey)`: returns the aggregator object at that point in the tree. Passing in the empty arrary `[]` for either or both parameter will return a total aggregator: row totals by passing in `[]` for `colKey`, column totals by passing in `[]` for `rowKey` and an overall total by passing in `[]` for both parameters.
 * `getColKeys()`, `getRowKeys()`: return arrays of values that can be passed into `getAggregator()` above. These values are arrays of attribute-values from the underlying data set, so these functions return arrays of arrays of strings.
 * `colVars`, `rowVars`: these are arrays of attribute-names from the underlying data set which define the `PivotData` structure, i.e. the values that were passed into `pivot()` as `options.cols` and `options.rows`
+* `forEachMatchingRecord(criteria, callback)`: calls `callback(record)` once for each record of the filtered original input which matches the `criteria`, which is an object of the form `{<attribute>: <value>, <attribute>: <value>...}`
 
 Once a renderer has queried out an aggregator object, it can get the value by calling `value()`. See the definition of [[Aggregators]] for more information.
