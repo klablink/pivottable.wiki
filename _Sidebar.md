@@ -1,17 +1,17 @@
 **[Frequently Asked Questions](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions)**
 
-[Full Parameter Documentation](https://github.com/nicolaskruchten/pivottable/wiki/Parameters)
+**[Full Parameter Documentation](https://github.com/nicolaskruchten/pivottable/wiki/Parameters)**
 
-[Input Formats](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats)
+**[Input Formats](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats)**
 
-[Aggregators](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators)
+**[Aggregators](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators)**
 
-[Renderers](https://github.com/nicolaskruchten/pivottable/wiki/Renderers)
+**[Renderers](https://github.com/nicolaskruchten/pivottable/wiki/Renderers)**
 
-[Derived Attributes](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes)
+**[Derived Attributes](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes)**
 
-[Localization](https://github.com/nicolaskruchten/pivottable/wiki/Localization)
+**[Localization](https://github.com/nicolaskruchten/pivottable/wiki/Localization)**
 
-[Charting and Exporting](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)
+**[Charting and Exporting](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)**
 
-[Used By](https://github.com/nicolaskruchten/pivottable/wiki/Used-By)**
+**[Used By](https://github.com/nicolaskruchten/pivottable/wiki/Used-By)**
