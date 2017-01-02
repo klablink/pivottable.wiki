@@ -1,4 +1,4 @@
-[Frequently Asked Questions](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions)
+**[Frequently Asked Questions](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions)**
 
 [Full Parameter Documentation](https://github.com/nicolaskruchten/pivottable/wiki/Parameters)
 
@@ -12,6 +12,6 @@
 
 [Localization](https://github.com/nicolaskruchten/pivottable/wiki/Localization)
 
-[Optional Extra Renderers: Charting and Exporting](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)
+[Charting and Exporting](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)
 
-[Used By](https://github.com/nicolaskruchten/pivottable/wiki/Used-By)
+[Used By](https://github.com/nicolaskruchten/pivottable/wiki/Used-By)**
