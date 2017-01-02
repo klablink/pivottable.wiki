@@ -1,4 +1,4 @@
- #### Table of Contents
+#### Table of Contents
 
 **[Frequently Asked Questions](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions)**
 
