@@ -1,5 +1,3 @@
-Some issues/questions come up more than once and I'll try to pull together some boilerplate answers here.
-
 * [Can't pass same parameters to `pivot()` and `pivotUI()`](#params)
 * [Multiple Aggregators in the UI and Renderers](#multi)
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
