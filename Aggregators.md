@@ -48,7 +48,7 @@ var countUnique = function(attributeArray) {
 }
 ```
 
-##Writing your own aggregators
+## Writing your own aggregators
 
 If you are using PivotTable.js in a context where you already know the attribute-names in the data, as well as the types of cell-values your users will want to see (i.e. you are writing a reporting system) then you can create your own aggregation functions so that users will not have to drag attributes into the aggregator-function box in the UI.
 
@@ -76,7 +76,7 @@ var successRate = function() {
 };
 ```
 
-##Built-in Aggregators and Aggregator Templates
+## Built-in Aggregators and Aggregator Templates
 
 Some built-in aggregator generators are available under `$.pivotUtilities.aggregators`, and these are created by using less-specialized "aggregator templates" (i.e. aggregator generator generators) available under `$.pivotUtilities.aggregatorTemplates`.
 
