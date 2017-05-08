@@ -8,7 +8,7 @@ var ageBinDeriver = function(record) {
 }
 ```
 
-##Built-in derivers
+## Built-in derivers
 
 Some built-in deriver generators are available under `$.pivotUtilities.derivers`
 
