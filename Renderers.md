@@ -5,7 +5,7 @@ The `renderers` parameter to the `pivotUI()` function is a dictionary of such fu
 The renderer mechanism is fairly generic, so it should be possible to write some fairly interesting renderers in a variety of frameworks. PivotTable.js ships with a Table renderer that has some neat extensions for visualization such as Heatmaps and Table Barcharts, as well as [[Optional Extra Renderers]] which can produce C3/D3 charts and/or export data to TSV format.
 
 
-##Built-in renderers
+## Built-in renderers
 
 Some built-in renderers are available under `$.pivotUtilities.renderers`
 
