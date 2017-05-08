@@ -1,6 +1,6 @@
 There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()` (see below). **Please note that `pivot()` and `pivotUI()` do not accept the same parameters**, and although certain sets of parameters will be parsed similarly by both, this is not generally true. See the [FAQ](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions#params).
 
-##`pivot(input [,options [,locale]])`
+## `pivot(input [,options [,locale]])`
 
 `pivot()` will inject an HTML table into the object onto which it is called, which will summarize `input` according to `options`.
 
@@ -28,7 +28,7 @@ Key  | Type | Default value | Description
 
 
 
-##`pivotUI(input [,options [,overwrite [,locale]]])`
+## `pivotUI(input [,options [,overwrite [,locale]]])`
 
 `pivotUI()` will draw a UI and then call `pivot()`. It will call `pivot()` every time the UI is changed via a drag'n'drop or an aggregator selection. The `options` object lets you set up the UI itself in terms of what visualization aggregators and effects are offered, and it lets you prepopulate the various options as well.
 
