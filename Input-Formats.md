@@ -1,6 +1,6 @@
 The input data is a set of **records** with **attributes** rather than rows with columns, as the pivot table output has rows and columns and having separate nomenclature keeps things from getting confusing.
 
-###CSV Files
+### CSV Files
 
 PivotTable.js can consume the output of [jquery-csv](https://code.google.com/p/jquery-csv/) or PapaParse
 
@@ -19,7 +19,7 @@ PivotTable.js can consume the output of [jquery-csv](https://code.google.com/p/j
 
 Two demos of this can be found here: [loading a CSV file from a server](http://nicolas.kruchten.com/pivottable/examples/mps_csv.html) and [loading a CSV file from your local machine without uploading to a server](http://nicolas.kruchten.com/pivottable/examples/local.html)
 
-###Arrays of objects
+### Arrays of objects
 
 One object per record, the object's keys are the attribute names. See [example](http://nicolas.kruchten.com/pivottable/examples/simple.html).
 
@@ -43,7 +43,7 @@ One object per record, the object's keys are the attribute names. See [example](
 </script>
 ```
 
-###Arrays of arrays
+### Arrays of arrays
 
 One sub-array per record, the first sub-array contains the attribute names. If subsequent sub-arrays are shorter than the first one, the trailing values are treated as if they contained the string value `"null"`. If subsequent sub-arrays are longer than the first one, excess values are ignored.
 
@@ -58,7 +58,7 @@ One sub-array per record, the first sub-array contains the attribute names. If s
 </script>
 ```
 
-###Functions that call back
+### Functions that call back
 
 The function will be called with a callback that takes an object as a parameter. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_function.html).
 
@@ -82,7 +82,7 @@ The function will be called with a callback that takes an object as a parameter.
 </script>
 ```
 
-###jQuery References to Simple Tables
+### jQuery References to Simple Tables
 
 If there exists in the DOM a table with a `thead` and `tbody` then a jQuery reference to that table will be accepted as input. Attribute names are assumed to be in `th` elements in `thead` and values are assumed to be in `td` elements in `tbody`. See [example](http://nicolas.kruchten.com/pivottable/examples/simple_ui_from_table.html).
 
