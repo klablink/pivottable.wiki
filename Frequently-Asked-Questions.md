@@ -13,7 +13,7 @@
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
 * [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
 
--
+---
 
 ### <a name="params">Can't pass same parameters to `pivot()` and `pivotUI()`
 
@@ -26,7 +26,7 @@
 * `pivotUI()` takes `aggregators`/`renderers` *objects* and `aggregatorName`/`rendererName` *keys*, because it must display a list of aggregators and renderers in its UI, while pre-loading with a specific aggregator and renderer. 
 * `pivot()` on the other hand takes a pair of `aggregator`/`renderer` *functions* in order to generate its output. (`pivot()` also takes an `aggregatorName` parameter but this is used only as a label in certain renderers.)
 
--
+---
 
 ### <a name="multi">Multiple Aggregators in the UI and Renderers
 
@@ -36,7 +36,7 @@
 
 **Current answer**: PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderer. I'm not sure how to gracefully support the creation of multiple Aggregators in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators. If you need this feature you could implement your own custom Aggregator which displays multiple values, or your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/nicolaskruchten/pivottable/issues/30)) but if you need UI support you may need to modify the UI code.
 
--
+---
 
 ### Accessing/saving PivotTable State
 
@@ -46,7 +46,7 @@
 
 **Current answer**: you can pass in a parameter to `pivotUI()` called `onRefresh` which is a function which will be called with the current configuration every time the user changes anything in the UI. If you call `pivotUI()` with this configuration and the same input, it will restore this state. This can be used to store the configuration in a cookie, or save/reload state etc. You can see an [example of this in action here](http://nicolas.kruchten.com/pivottable/examples/onrefresh.html).
 
--
+---
 
 ### Server-side integration
 
@@ -56,7 +56,7 @@
 
 **Current answer**: PivotTable.js is designed to be a browser-side component, and requires all the data that it is to operate on to be supplied up front in the browser: no AJAX-style interactions once loaded. In that sense, you can integrate this library with any server which is able to provide data in a compatible format, but there is no 'deep' integration beyond the original data load. Architecturally, this kind of deep integration would require a major rewrite, and this is not in the plans. That said, some people in [#150](https://github.com/nicolaskruchten/pivottable/issues/150) seem to have gotten somewhere with different server-side models.
 
--
+---
 
 ### Input Data Size
 
@@ -66,7 +66,7 @@
 
 **Current answer**: the best answer so far is "try it and see", as the performance of the system will depend on the machine/browser being used, the exact nature of the aggregators etc. It's proven difficult to give rules of thumb for estimating what will work well beyond 100,000 records, but certainly up to that point results seem satisfactory for most applications.
 
--
+---
 
 ### <a name="totals">Hiding Totals in the Table Renderer
 
@@ -80,7 +80,7 @@
 .pvtTotal, .pvtTotalLabel, .pvtGrandTotal {display: none}
 ```
 
--
+---
 
 ### <a name="pagination">Pagination in the Table Renderer
 
@@ -90,7 +90,7 @@
 
 **Current answer**: This is not a supported feature of any built-in renderer. If you need this you will need to write your own renderer or apply a jQuery transformation to the output of the built-in ones using another library.
 
--
+---
 
 ### Sorting in built-in Table Renderer
 
@@ -100,7 +100,7 @@
 
 **Current answer**:  The little arrow icons near the aggregator dropdown allow you to sort renderer output either by row/column key (the default) or by rol/column total. It is not currently possible to order by arbitrary columns, although there is a commercial third-party plugin to do so, available at http://www.nrecosite.com/pivot_table_aspnet.aspx
 
--
+---
 
 ### Drilldown in built-in Table Renderer
 
@@ -110,7 +110,7 @@
 
 **Current answer**: The table renderer supports a `clickCallback` parameter which you can see in action in [this example](http://nicolas.kruchten.com/pivottable/examples/mps_prepop.html).
 
--
+---
 
 ### <a name="subtotals">Subtotals with Expand/Collapse in built-in Table Renderer
 
@@ -120,7 +120,7 @@
 
 **Current answer**: The built-in Table Renderer doesn't support subtotals. However, the excellent [Subtotal.js plugin for this library](http://nagarajanchinnasamy.com/subtotal/examples/) provides a set of Renderers that do!
 
--
+---
 
 ### <a name="heatmap-colour-scale">Heatmap Colour Scale
 
@@ -130,7 +130,7 @@
 
 **Current answer**: You can use the `rendererOptions.heatmap.colourScaleGenerator` parameter to specify a custom colour scale. See the [Montreal Weather example](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
 
--
+---
 
 ### Exporting Renderer output to Excel or Images
 
@@ -140,7 +140,7 @@
 
 **Current answer**: I think that this feature is a bit out of scope for this library, given the variety of possible Renderers. There is, however, an optional `export_renderers` file, which will generate TSV output similar to the Table Renderer, which can be copy-pasted to Excel (see [example](http://nicolas.kruchten.com/pivottable/examples/mps_export.html)). If the `export_renderers` add-on doesn't meet your needs, you could add extra code to your page to extract the information you want from the DOM and export to whatever target you are wanting, or you could implement your own renderer which includes an export function.
 
--
+---
 
 ### Supporting Charting library X (ChartJS, HighCharts etc)
 
@@ -154,7 +154,7 @@ I chose Google Charts initially because it was the only library available at tha
 
 Note that the third-party [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS) plugin adds support for Highcharts.
 
--
+---
 
 ### Pie Charts in the chart renderers
 
