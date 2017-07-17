@@ -1,4 +1,4 @@
-The input data is a set of **records** with **attributes** rather than rows with columns, as the pivot table output has rows and columns and having separate nomenclature keeps things from getting confusing.
+The input data is a set of **records** with **attributes** which can be passed in in a number of ways... Note: attributes are assumed to be scalar values (i.e. strings or numbers) and not objects!
 
 ### CSV Files
 
