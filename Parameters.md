@@ -57,6 +57,8 @@ Key  | Type | Default value | Description
 `inclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to include in rendering; used to prepopulate the filter menus that appear on double-click (overrides `exclusions` below)
 `exclusions` | object of arrays of strings | {} | object whose keys are attribute names and values are arrays of attribute values which denote records to exclude from rendering; used to prepopulate the filter menus that appear on double-click
 `hiddenAttributes` | array of strings | [] |  contains attribute names to omit from the UI
+`hiddenFromAggregators` | array of strings | [] |  contains attribute names to omit from the aggregator arguments dropdowns
+`hiddenFromDragDrop` | array of strings | [] |  contains attribute names to omit from the drag'n'drop portion of the UI
 `sorters` |  object or function | `{}` |  accessed or called with an attribute name and can return a [function which can be used as an argument to `array.sort`](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example 1](http://nicolas.kruchten.com/pivottable/examples/mps_agg.html) and [example 2](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
 `onRefresh` | function | `function(){}` | called upon renderer refresh with an object representing the current UI settings (see [example](http://nicolas.kruchten.com/pivottable/examples/onrefresh.html))
 `menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
