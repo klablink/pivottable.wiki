@@ -14,7 +14,7 @@ Key  | Type | Default value | Description
 ---- | ---- | ------------- | -----------
 `rows`  | array of strings | [] | array of attribute names to use as rows
 `cols` | array of strings | [] | array of attribute names for use as columns
-`aggregator` | function | `count()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
+`aggregator` | function | `$.pivotUtilities.aggregators["Count"]()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
 `aggregatorName` | string | `"Count"`  | Name of the aggregator, used for display purposes in some renderers
 `renderer` | function | `table()` | generates output from pivot data structure (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 `rowOrder` | string | `"key_a_to_z"` | the order in which row data is provided to the renderer, must be one of `"key_a_to_z"`, `"value_a_to_z"`, `"value_z_to_a"`, ordering by value orders by row total
@@ -45,9 +45,9 @@ Key  | Type | Default value | Description
 `rows` | array of strings | [] | attribute names to prepopulate in row area
 `cols` | array of strings | [] | attribute names to prepopulate in cols area
 `vals` | array of strings | [] | attribute names to prepopulate in vals area (gets passed to aggregator generating function)
-`aggregators` | object of functions | (common aggregators) | dictionary of generators for aggregation functions in dropdown (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
+`aggregators` | object of functions | `$.pivotUtilities.aggregators` | dictionary of generators for aggregation functions in dropdown (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
 `aggregatorName` | string | first key in `aggregators` | aggregator to prepopulate in dropdown i.e. key to `aggregators` object 
-`renderers` | object of functions | (various renderers) | dictionary of rendering functions (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
+`renderers` | object of functions | `$.pivotUtilities.renderers` | dictionary of rendering functions (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 `rendererName` | string | first key in `renderers` | renderer to prepopulate in dropdown, i.e key to `renderers` object
 `rowOrder` | string | `"key_a_to_z"` | the order in which row data is provided to the renderer, must be one of `"key_a_to_z"`, `"value_a_to_z"`, `"value_z_to_a"`, ordering by value orders by row total
 `colOrder` | string | `"key_a_to_z"` | the order in which column data is provided to the renderer, must be one of `"key_a_to_z"`, `"value_a_to_z"`, `"value_z_to_a"`, ordering by value orders by column total
