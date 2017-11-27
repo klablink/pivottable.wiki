@@ -14,7 +14,7 @@ Key  | Type | Default value | Description
 ---- | ---- | ------------- | -----------
 `rows`  | array of strings | [] | array of attribute names to use as rows
 `cols` | array of strings | [] | array of attribute names for use as columns
-`aggregator` | function | `$.pivotUtilities.aggregators["Count"]()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
+`aggregator` | function | `$.pivotUtilities .aggregators["Count"]()`  | constructor for an object which will aggregate results per cell (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators))
 `aggregatorName` | string | `"Count"`  | Name of the aggregator, used for display purposes in some renderers
 `renderer` | function | `table()` | generates output from pivot data structure (see [documentation](https://github.com/nicolaskruchten/pivottable/wiki/Renderers))
 `rowOrder` | string | `"key_a_to_z"` | the order in which row data is provided to the renderer, must be one of `"key_a_to_z"`, `"value_a_to_z"`, `"value_z_to_a"`, ordering by value orders by row total
