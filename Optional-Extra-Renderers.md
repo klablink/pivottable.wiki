@@ -3,6 +3,14 @@ In addition to the built-in table, heatmap and table-barchart [[renderers]], Piv
 You can also find third-party renderers such as [Subtotal.js](http://nagarajanchinnasamy.com/subtotal/examples/), [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS) and the [NReco extensions](http://www.nrecosite.com/pivot_table_aspnet.aspx)
 
 
+## Plotly Charts ([demo](http://nicolaskruchten.github.io/pivottable/examples/plotly.html))
+
+In order to use these, in addition to including the `plotly_renderers.js` file, you must first include Plotly in your `<head>`:
+
+```html
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+```
+
 ## C3 Charts ([demo](http://nicolaskruchten.github.io/pivottable/examples/c3.html))
 
 In order to use these, in addition to including the `c3_renderers.js` file, you must first include D3 and C3 in your `<head>`:
