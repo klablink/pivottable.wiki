@@ -5,7 +5,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 * [redash.io](http://redash.io/)
 * [WikiSuite](http://wikisuite.org/)
 * [Tiki Wiki](https://doc.tiki.org/PluginPivotTable)
-* [Kohesion](https://www.kohezion.com/)
+* [Kohezion](https://www.kohezion.com/)
 * [SQLwallet](http://www.sqlwallet.com)
 * [Javascript Pivot Table for ASP.NET](http://www.nrecosite.com/pivot_table_aspnet.aspx)
 * [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS)
