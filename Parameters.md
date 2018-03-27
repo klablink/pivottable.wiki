@@ -23,7 +23,7 @@ Key  | Type | Default value | Description
 `dataClass` | function | `$.pivotUtilities.PivotData` | Constructor for the data class to be built and passed to the Renderer (should be a subclass of the default)
 `filter` | function | `function(){return true;}` | called on each record, returns `false` if the record is to be excluded from the input before rendering or `true` otherwise
 `sorters` | object or function | `{}` |  accessed or called with an attribute name and can return a [function which can be used as an argument to `array.sort`](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) for output purposes. If no function is returned, the default sorting mechanism is a built-in "natural sort" implementation. Useful for sorting attributes like month names, see [example 1](http://nicolas.kruchten.com/pivottable/examples/mps_agg.html) and [example 2](http://nicolas.kruchten.com/pivottable/examples/montreal_2014.html).
-`rendererOptions` | object | {} | object passed through to renderer as options
+`rendererOptions` | object | {} | object passed through to renderer as options. See [[Renderers]] and [[Optional Extra Renderers]] for details.
 `localeStrings` | object | `en` strings | locale-specific strings for error messages (see `locale` parameter below)
 
 
@@ -64,5 +64,5 @@ Key  | Type | Default value | Description
 `menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
 `autoSortUnusedAttrs` | boolean | false | controls whether or not unused attributes are kept sorted in the UI
 `unusedAttrsVertical` | boolean or integer | 85 | controls whether or not unused attributes are shown vertically instead of the default which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default) then if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically
-`rendererOptions` | object | {} | passed through to renderer as options
+`rendererOptions` | object | {} | passed through to renderer as options. See [[Renderers]] and [[Optional Extra Renderers]] for details.
 `localeStrings` | object | `en` strings | locale-specific strings for UI display (see `locale` parameter below)
