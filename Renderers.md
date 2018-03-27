@@ -4,10 +4,17 @@ The `renderers` parameter to the `pivotUI()` function is a dictionary of such fu
 
 The renderer mechanism is fairly generic, so it should be possible to write some fairly interesting renderers in a variety of frameworks. PivotTable.js ships with a Table renderer that has some neat extensions for visualization such as Heatmaps and Table Barcharts, as well as [[Optional Extra Renderers]] which can produce C3/D3 charts and/or export data to TSV format.
 
+### `rendererOptions`
+
+The `rendererOptions` parameter of `pivot()` and `pivotUI()` is passed to all renderers, and different renderers read different keys in this object. See below for the built-in renderers, and the relevant sections for the [Plotly, C3 and other renderers](Optional Extra Renderers).
 
 ## Built-in renderers
 
-Some built-in renderers are available under `$.pivotUtilities.renderers`
+Some built-in renderers (Table, Table Barchart, Table Heatmaps) are available under `$.pivotUtilities.renderers`
+
+### Table Heatmap `rendererOptions`
+
+The Table Heatmap renderers accept a `heatmap` key in the `rendererOptions` object. A single key `colorScaleGenerator` is read from this object, and it should be a function that accepts an array of values and returns a function which returns a CSS colour for any value passed in. Basically a D3-style color-map. There is an example here: https://pivottable.js.org/examples/montreal_2014.html
 
 ## The `PivotData` object
 
