@@ -8,7 +8,7 @@ You can also find third-party renderers such as [Subtotal.js](http://nagarajanch
 In order to use these, in addition to including the `plotly_renderers.js` file, you must first include Plotly in your `<head>`:
 
 ```html
-<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+<script src="https://cdn.plot.ly/plotly-basic-latest.min.js"></script>
 ```
 
 ## C3 Charts ([demo](http://nicolaskruchten.github.io/pivottable/examples/c3.html))
