@@ -32,6 +32,8 @@ Finally, you must pass into `pivotUI()` some of the renderers that `c3_renderers
 
 The C3 renderers all accept a `c3` key in the `rendererOptions` object. This key is merged into the object passed into `c3.generate()` and can be used to control chart size, axis formatting, legend, colours etc. Full documentation for the parameters accept can be found here: http://c3js.org/reference.html 
 
+An example of how to control the size of a C3 chart is here: https://pivottable.js.org/examples/scatter.html and custom colours here: https://pivottable.js.org/examples/c3.html
+
 ## D3 Visualizations ([demo](http://nicolaskruchten.github.io/pivottable/examples/d3.html))
 
 In order to use these, in addition to including the `d3_renderers.js` file, you must first include D3 in your `<head>`:
