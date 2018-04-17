@@ -38,4 +38,6 @@ The second parameter interpolates as follows:
 
 Remember that PivotTable.js uses a fairly simple natural sort so if you want to pivot across, say, month names (%n) then make sure you include the month number first (i.e. use "%m-%n" as your formatting string) otherwise your months will be sorted alphabetically!
 
-*Localization note:* The third and fourth parameters to the `dateFormat` deriver are arrays of locale-specific month and day names, and they default to English values.
+The third parameter to the `dateFormat` deriver specifies if the input should be assumed to be in the UTC timezone or not, and it default to `false`.
+
+*Localization note:* The fourth and fifth parameters to the `dateFormat` deriver are arrays of locale-specific month and day names, and they default to English values.
