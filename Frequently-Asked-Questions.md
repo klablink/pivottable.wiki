@@ -1,3 +1,4 @@
+* [Custom treatment for a give column](#columns)
 * [Can't pass same parameters to `pivot()` and `pivotUI()`](#params)
 * [Multiple Aggregators in the UI and Renderers](#multi)
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
@@ -13,6 +14,14 @@
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
 * [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
 * [Charts size, colour, legend and other options](#chart-options)
+
+---
+
+### <a name="columns">Custom treatment for a give column
+
+**Question**: Can I apply custom formatting to one column? Can I have one column which is computed differently from the others?
+
+**Current answer**: No. All cells in the output are computed and formatted the same way. This library is not a general-purpose tabular-reporting system.
 
 ---
 
