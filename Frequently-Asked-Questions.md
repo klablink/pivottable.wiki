@@ -1,4 +1,4 @@
-* [Custom treatment for a give column](#columns)
+* [Custom treatment for a given column](#columns)
 * [Can't pass same parameters to `pivot()` and `pivotUI()`](#params)
 * [Multiple Aggregators in the UI and Renderers](#multi)
 * [Accessing/saving PivotTable State](#accessingsaving-pivottable-state)
@@ -17,7 +17,7 @@
 
 ---
 
-### <a name="columns">Custom treatment for a give column
+### <a name="columns">Custom treatment for a given column
 
 **Question**: Can I apply custom formatting to one column? Can I have one column which is computed differently from the others?
 
