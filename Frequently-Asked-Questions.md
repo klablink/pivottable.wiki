@@ -19,9 +19,11 @@
 
 ### <a name="columns">Custom treatment for a given column
 
+**Related Issues**: [#900](https://github.com/nicolaskruchten/pivottable/issues/900), [#910](https://github.com/nicolaskruchten/pivottable/issues/910)
+
 **Question**: Can I apply custom formatting to one column? Can I have one column which is computed differently from the others?
 
-**Current answer**: No. All cells in the output are computed and formatted the same way. This library is not a general-purpose tabular-reporting system.
+**Current answer**: No. All cells in the output are computed and formatted the same way: they are either all sums or all averages etc.
 
 ---
 
