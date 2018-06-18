@@ -1,4 +1,4 @@
-There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()` (see below). **Please note that `pivot()` and `pivotUI()` do not accept the same parameters**, and although certain sets of parameters will be parsed similarly by both, this is not generally true. See the [FAQ](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions#params).
+There are two main functions defined in `pivot.coffee`: `pivot()` and `pivotUI()` (see below). **Please note that `pivot()` and `pivotUI()` do not accept the same parameters**, and although certain sets of parameters will be parsed similarly by both, this is not generally true. See the [FAQ](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions#params). If you want to use `pivotUI()` without the UI, you may use the `showUI` parameter.
 
 ## `pivot(input [,options [,locale]])`
 
@@ -64,5 +64,6 @@ Key  | Type | Default value | Description
 `menuLimit` | integer | 50 | maximum number of values to list in the double-click menu 
 `autoSortUnusedAttrs` | boolean | false | controls whether or not unused attributes are kept sorted in the UI
 `unusedAttrsVertical` | boolean or integer | 85 | controls whether or not unused attributes are shown vertically instead of the default which is horizontally. true means always vertical, false means always horizontal. If set to a number (as is the default) then if the attributes' names' combined length in characters exceeds the number then the attributes will be shown vertically
+`showUI` | boolean | `true` | controls whether the drag'n'drop UI is shown. Set to `false` to emulate the behaviour of `pivot()` with the `pivotUI()` signature.
 `rendererOptions` | object | {} | passed through to renderer as options. See [[Renderers]] and [[Optional Extra Renderers]] for details.
 `localeStrings` | object | `en` strings | locale-specific strings for UI display (see `locale` parameter below)
