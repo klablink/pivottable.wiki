@@ -12,9 +12,13 @@ The `rendererOptions` parameter of `pivot()` and `pivotUI()` is passed to all re
 
 Some built-in renderers (Table, Table Barchart, Table Heatmaps) are available under `$.pivotUtilities.renderers`
 
+### Table `rendererOptions`
+
+The Table renderers accept a `table` key in the `rendererOptions` object. A single key `clickCallback` is read from this object, and it should be a function that is to be called when cells are clicked on, with signature `(e, value, filters, pivotData)`. `e` is the underlying click event, `value` is the cell value, and `filters` are meant to be passed to `pivotData.forEachMatchingRecord(filters, callback)` to iterate over each record that contributed to that cell's value, firing `callback` for each one. There is an example here: https://pivottable.js.org/examples/mps_prepop.html
+
 ### Table Heatmap `rendererOptions`
 
-The Table Heatmap renderers accept a `heatmap` key in the `rendererOptions` object. A single key `colorScaleGenerator` is read from this object, and it should be a function that accepts an array of values and returns a function which returns a CSS colour for any value passed in. Basically a D3-style color-map. There is an example here: https://pivottable.js.org/examples/montreal_2014.html
+The Table Heatmap renderers accept a `heatmap` key in the `rendererOptions` object in addition to the `table` one listed above. A single key `colorScaleGenerator` is read from this object, and it should be a function that accepts an array of values and returns a function which returns a CSS colour for any value passed in. Basically a D3-style color-map. There is an example here: https://pivottable.js.org/examples/montreal_2014.html
 
 ## The `PivotData` object
 
