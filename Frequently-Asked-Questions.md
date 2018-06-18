@@ -38,6 +38,8 @@
 * `pivotUI()` takes `aggregators`/`renderers` *objects* and `aggregatorName`/`rendererName` *keys*, because it must display a list of aggregators and renderers in its UI, while pre-loading with a specific aggregator and renderer. 
 * `pivot()` on the other hand takes a pair of `aggregator`/`renderer` *functions* in order to generate its output. (`pivot()` also takes an `aggregatorName` parameter but this is used only as a label in certain renderers.)
 
+**Note**: if you want to use `pivotUI()` but in certain cases just hide the UI, you can use the new `showUI` parameter.
+
 ---
 
 ### <a name="multi">Multiple Aggregators in the UI and Renderers
