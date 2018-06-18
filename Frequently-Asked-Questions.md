@@ -88,7 +88,7 @@
 
 **Question**: Can I hide the totals in the built-in table renderer?
 
-**Current answer**: Yes, with the following CSS.
+**Current answer**: Yes, with the following CSS, or using the [`rowTotals` and/or `colTotals` renderer options](https://github.com/nicolaskruchten/pivottable/wiki/Renderers#table-rendereroptions).
 
 ```css
 .pvtTotal, .pvtTotalLabel, .pvtGrandTotal {display: none}
