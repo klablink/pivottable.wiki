@@ -6,7 +6,7 @@ The renderer mechanism is fairly generic, so it should be possible to write some
 
 ### `rendererOptions`
 
-The `rendererOptions` parameter of `pivot()` and `pivotUI()` is passed to all renderers, and different renderers read different keys in this object. See below for the built-in renderers, and the relevant sections for the [Plotly, C3 and other renderers](Optional Extra Renderers).
+The `rendererOptions` parameter of `pivot()` and `pivotUI()` is passed to all renderers, and different renderers read different keys in this object. See below for the built-in renderers, and the relevant sections for the [Plotly, C3 and other renderers](Optional-Extra-Renderers).
 
 ## Built-in renderers
 
