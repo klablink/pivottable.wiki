@@ -14,7 +14,11 @@ Some built-in renderers (Table, Table Barchart, Table Heatmaps) are available un
 
 ### Table `rendererOptions`
 
-The Table renderers accept a `table` key in the `rendererOptions` object. A single key `clickCallback` is read from this object, and it should be a function that is to be called when cells are clicked on, with signature `(e, value, filters, pivotData)`. `e` is the underlying click event, `value` is the cell value, and `filters` are meant to be passed to `pivotData.forEachMatchingRecord(filters, callback)` to iterate over each record that contributed to that cell's value, firing `callback` for each one. There is an example here: https://pivottable.js.org/examples/mps_prepop.html
+The Table renderers accept a `table` key in the `rendererOptions` object. 
+
+This object can take boolean `rowTotals` and `colTotals` keys which both default to `true` and control the rendering of row- and column-totals. Grand totals are only shown when both are `true`. Note that even when set to `false`, totals will be shown if doing otherwise would cause the rendering of an empty table.
+
+Additionally, a `clickCallback` key is read from this object, and it should be a function that is to be called when cells are clicked on, with signature `(e, value, filters, pivotData)`. `e` is the underlying click event, `value` is the cell value, and `filters` are meant to be passed to `pivotData.forEachMatchingRecord(filters, callback)` to iterate over each record that contributed to that cell's value, firing `callback` for each one. There is an example here: https://pivottable.js.org/examples/mps_prepop.html
 
 ### Table Heatmap `rendererOptions`
 
