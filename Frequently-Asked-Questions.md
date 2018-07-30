@@ -1,3 +1,5 @@
+* [Getting help](#support)
+* [Contributing](#contributing)
 * [Custom treatment for a given column](#columns)
 * [Can't pass same parameters to `pivot()` and `pivotUI()`](#params)
 * [Multiple Aggregators in the UI and Renderers](#multi)
@@ -12,8 +14,25 @@
 * [Heatmap Colour Scale](#heatmap-colour-scale)
 * [Exporting Renderer output to Excel or Images](#exporting-renderer-output-to-excel-or-images)
 * [Supporting Charting library X ](#supporting-charting-library-x-chartjs-highcharts-etc)
+* [Supporting Framework X ](#frameworks)
 * [Pie Charts in the chart renderers](#pie-charts-in-the-chart-renderers)
 * [Charts size, colour, legend and other options](#chart-options)
+
+---
+
+### <a name="support">Getting help
+
+**Question**: How can I get help with PivotTable.js?
+
+**Answer**: Please see the [support guidelines](https://github.com/nicolaskruchten/pivottable/blob/master/SUPPORT.md).
+
+---
+
+### <a name="contributing">Contributing
+
+**Question**: How can I contribute to PivotTable.js?
+
+**Answer**: Please see the [contribution guidelines](https://github.com/nicolaskruchten/pivottable/blob/master/CONTRIBUTING.md).
 
 ---
 
@@ -167,6 +186,16 @@
 I chose Google Charts initially because it was the only library available at that time that supported line/bar/stacked charts with basically identical input formats and provided decent tooltip and legend support. I added C3 support because that library met the above requirements, while being self-hostable (you don't need to request the javascript from Google).
 
 Note that the third-party [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS) plugin adds support for Highcharts.
+
+---
+
+### <a name="frameworks">Supporting Framework X (React, Angular etc)
+
+**Question**: I'm trying to use PivotTable.js with Framework X, how can I do it? Is PivotTable.js compatible with Framework X?
+
+**Current answer**: It is not a stated goal of this project to support every Javascript framework directly, but rather to create a building block that is easy to integrate. The integration is your job :)
+
+Regarding specific frameworks, for React there is a successor project to this one by the same author called [react-pivottable](https://react-pivottable.js.org/) and for Angular, various community members have been successful and [have documented their efforts](https://github.com/nicolaskruchten/pivottable/issues/208).
 
 ---
 
