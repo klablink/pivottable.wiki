@@ -16,6 +16,8 @@ Finally, you must pass into `pivotUI()` some of the renderers that `plotly_rende
 
 The Plotly renderers all accept a `plotly` key in the `rendererOptions` object. This key is merged into the `layout` parameter passed to `Plotly.newPlot()` and can be used to control plot size, margins, fonts, axes, legend, background colours etc. Full documentation for the `layout` object is here: https://plot.ly/javascript/reference/#layout
 
+The Plotly renderers all accept a `plotlyConfig` key in the `rendererOptions` object. This key is used as the `config` parameter passed to `Plotly.newPlot()` and can be used to control various aspects of the interactivity/behaviour of the chart, including the modebar. Full documentation for the `config` object is here: https://plot.ly/javascript/configuration-options/
+
 ## C3 Charts ([demo](http://nicolaskruchten.github.io/pivottable/examples/c3.html))
 
 In order to use these, in addition to including the `c3_renderers.js` file, you must first include D3 and C3 in your `<head>`:
