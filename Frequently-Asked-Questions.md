@@ -205,9 +205,7 @@ Regarding specific frameworks, for React there is a successor project to this on
 
 **Question**: Why aren't Pie Charts included in the chart renderers?
 
-**Current answer**: Pie Charts give wrong/misleading output in Google Charts if activated naively (see [my reply to this PR](../pull/188#issuecomment-50277394)) so they are not included.
-
-In order for Pie Charts to be first class citizens in PivotTable.js, we would have to be able to display multiple pie charts at once (sharing legends!), based on what the user put in the 'columns' section of the UI, but neither Google Charts nor C3 easily make it possible to do this at the moment. Plotly does handle it but with poor labeling support. 
+**Current answer**: They are now, in the Plotly renderers!
 
 ---
 
