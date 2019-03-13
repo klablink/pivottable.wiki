@@ -41,7 +41,7 @@
 
 **Question**: Can I hire the author for consulting work or pay for features to be added?
 
-**Answer**: The main author of this library is employed full-time and not available for consulting or contracting work at this time. This project is more or less feature-complete and the general guidance on new renderers, features etc is that they should be developed as plugins similar to Subtotal.js wherever possible, rather than adding features to the existing built-in renderers, aggregators etc.
+**Answer**: The main author of this library is employed full-time and not available for consulting or contracting work at the moment. This project is more or less feature-complete and the general guidance on new renderers, features etc is that they should be developed as plugins similar to Subtotal.js wherever possible, rather than adding features to the existing built-in renderers, aggregators etc.
 
 ---
 
