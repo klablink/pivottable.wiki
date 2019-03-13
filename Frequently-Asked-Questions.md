@@ -1,5 +1,6 @@
 * [Getting help](#support)
 * [Contributing](#contributing)
+* [Consulting or paying for features](#consulting)
 * [Custom treatment for a given column](#columns)
 * [Can't pass same parameters to `pivot()` and `pivotUI()`](#params)
 * [Multiple Aggregators in the UI and Renderers](#multi)
@@ -33,6 +34,14 @@
 **Question**: How can I contribute to PivotTable.js?
 
 **Answer**: Please see the [contribution guidelines](https://github.com/nicolaskruchten/pivottable/blob/master/CONTRIBUTING.md).
+
+---
+
+### <a name="consulting">Consulting or paying for features
+
+**Question**: Can I hire the author for consulting work or pay for features to be added?
+
+**Answer**: The main author of this library is employed full-time and not available for consulting or contracting work at this time. This project is more or less feature-complete and the general guidance on new renderers, features etc is that they should be developed as plugins similar to Subtotal.js wherever possible, rather than adding features to the existing built-in renderers, aggregators etc.
 
 ---
 
