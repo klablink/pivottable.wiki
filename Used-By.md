@@ -3,6 +3,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 * [rpivotTable for RStudio](https://github.com/smartinsightsfromdata/rpivotTable)
 * [pivottablejs for Jupyter](https://pypi.python.org/pypi/pivottablejs)
 * [redash.io](http://redash.io/)
+* [PivotHelper](https://github.com/BjoernKW/PivotHelper)
 * [WikiSuite](http://wikisuite.org/)
 * [Tiki Wiki](https://doc.tiki.org/PluginPivotTable)
 * [Kohezion](https://www.kohezion.com/)
