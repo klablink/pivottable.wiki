@@ -6,6 +6,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 * [PivotHelper](https://github.com/BjoernKW/PivotHelper)
 * [WikiSuite](http://wikisuite.org/)
 * [Tiki Wiki](https://doc.tiki.org/PluginPivotTable)
+* [Koia](https://github.com/centeractive/koia)
 * [Kohezion](https://www.kohezion.com/)
 * [SQLwallet](http://www.sqlwallet.com)
 * [Javascript Pivot Table for ASP.NET](http://www.nrecosite.com/pivot_table_aspnet.aspx)
