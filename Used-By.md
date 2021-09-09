@@ -4,6 +4,7 @@ Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/ne
 * [pivottablejs for Jupyter](https://pypi.python.org/pypi/pivottablejs)
 * [redash.io](http://redash.io/)
 * [PivotHelper](https://github.com/BjoernKW/PivotHelper)
+* [Multifact-Pivottable](http://pranjalgoswami.in/multifact-pivottable/examples/index.html)
 * [WikiSuite](http://wikisuite.org/)
 * [Tiki Wiki](https://doc.tiki.org/PluginPivotTable)
 * [Koia](https://github.com/centeractive/koia)
