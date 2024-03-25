@@ -25,7 +25,7 @@
 
 **Question**: How can I get help with PivotTable.js?
 
-**Answer**: Please see the [support guidelines](https://github.com/nicolaskruchten/pivottable/blob/master/SUPPORT.md).
+**Answer**: Please see the [support guidelines](https://github.com/klablink/pivottable/blob/master/SUPPORT.md).
 
 ---
 
@@ -33,7 +33,7 @@
 
 **Question**: How can I contribute to PivotTable.js?
 
-**Answer**: Please see the [contribution guidelines](https://github.com/nicolaskruchten/pivottable/blob/master/CONTRIBUTING.md).
+**Answer**: Please see the [contribution guidelines](https://github.com/klablink/pivottable/blob/master/CONTRIBUTING.md).
 
 ---
 
@@ -47,7 +47,7 @@
 
 ### <a name="columns">Custom treatment for a given column
 
-**Related Issues**: [#900](https://github.com/nicolaskruchten/pivottable/issues/900), [#910](https://github.com/nicolaskruchten/pivottable/issues/910)
+**Related Issues**: [#900](https://github.com/klablink/pivottable/issues/900), [#910](https://github.com/klablink/pivottable/issues/910)
 
 **Question**: Can I apply custom formatting to one column? Can I have one column which is computed differently from the others?
 
@@ -57,7 +57,7 @@
 
 ### <a name="params">Can't pass same parameters to `pivot()` and `pivotUI()`
 
-**Related Issues**: [#456](https://github.com/nicolaskruchten/pivottable/issues/456), [#451](https://github.com/nicolaskruchten/pivottable/issues/451), [#446](https://github.com/nicolaskruchten/pivottable/issues/446)
+**Related Issues**: [#456](https://github.com/klablink/pivottable/issues/456), [#451](https://github.com/klablink/pivottable/issues/451), [#446](https://github.com/klablink/pivottable/issues/446)
 
 **Question**: Why can't I call `pivot()` with the same parameters as `pivotUI()` and vice versa?
 
@@ -72,17 +72,17 @@
 
 ### <a name="multi">Multiple Aggregators in the UI and Renderers
 
-**Related Issues**: [#30](https://github.com/nicolaskruchten/pivottable/issues/30), [#73](https://github.com/nicolaskruchten/pivottable/issues/73)
+**Related Issues**: [#30](https://github.com/klablink/pivottable/issues/30), [#73](https://github.com/klablink/pivottable/issues/73)
 
 **Question**: How can I use multiple aggregators? For example, showing a table which has sum(x) and avg(x) or sum(x) and sum(y)?
 
-**Current answer**: PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderer. I'm not sure how to gracefully support the creation of multiple Aggregators in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators. If you need this feature you could implement your own custom Aggregator which displays multiple values, or your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/nicolaskruchten/pivottable/issues/30)) but if you need UI support you may need to modify the UI code.
+**Current answer**: PivotTable.js currently supports only one Aggregator in the drag'n'drop UI and in the built-in Renderer. I'm not sure how to gracefully support the creation of multiple Aggregators in the UI at the moment, nor am I clear on how Renderers like the Google Chart Renderers would support multiple Aggregators. If you need this feature you could implement your own custom Aggregator which displays multiple values, or your own custom Renderer using the built-in Table Renderer as a starting point (like the person who shared their work in [issue #30](https://github.com/klablink/pivottable/issues/30)) but if you need UI support you may need to modify the UI code.
 
 ---
 
 ### Accessing/saving PivotTable State
 
-**Related Issues**: [saved search](https://github.com/nicolaskruchten/pivottable/issues?q=is%3Aissue+onrefresh)
+**Related Issues**: [saved search](https://github.com/klablink/pivottable/issues?q=is%3Aissue+onrefresh)
 
 **Question**: How can I access the user-selected options and/or state of the PivotTable?
 
@@ -92,17 +92,17 @@
 
 ### Server-side integration
 
-**Related Issues**: [#150](https://github.com/nicolaskruchten/pivottable/issues/150)
+**Related Issues**: [#150](https://github.com/klablink/pivottable/issues/150)
 
 **Question**: Can I integrate PivotTable.js with an OLAP Server? Can some of the computation be done server-side?
 
-**Current answer**: PivotTable.js is designed to be a browser-side component, and requires all the data that it is to operate on to be supplied up front in the browser: no AJAX-style interactions once loaded. In that sense, you can integrate this library with any server which is able to provide data in a compatible format, but there is no 'deep' integration beyond the original data load. Architecturally, this kind of deep integration would require a major rewrite, and this is not in the plans. That said, some people in [#150](https://github.com/nicolaskruchten/pivottable/issues/150) seem to have gotten somewhere with different server-side models.
+**Current answer**: PivotTable.js is designed to be a browser-side component, and requires all the data that it is to operate on to be supplied up front in the browser: no AJAX-style interactions once loaded. In that sense, you can integrate this library with any server which is able to provide data in a compatible format, but there is no 'deep' integration beyond the original data load. Architecturally, this kind of deep integration would require a major rewrite, and this is not in the plans. That said, some people in [#150](https://github.com/klablink/pivottable/issues/150) seem to have gotten somewhere with different server-side models.
 
 ---
 
 ### Input Data Size
 
-**Related Issues**: [#36](https://github.com/nicolaskruchten/pivottable/issues/36), [#90](https://github.com/nicolaskruchten/pivottable/issues/90), [#203](https://github.com/nicolaskruchten/pivottable/issues/203)
+**Related Issues**: [#36](https://github.com/klablink/pivottable/issues/36), [#90](https://github.com/klablink/pivottable/issues/90), [#203](https://github.com/klablink/pivottable/issues/203)
 
 **Question**: How big can the input data be?
 
@@ -116,7 +116,7 @@
 
 **Question**: Can I hide the totals in the built-in table renderer?
 
-**Current answer**: Yes, with the following CSS, or using the [`rowTotals` and/or `colTotals` renderer options](https://github.com/nicolaskruchten/pivottable/wiki/Renderers#table-rendereroptions).
+**Current answer**: Yes, with the following CSS, or using the [`rowTotals` and/or `colTotals` renderer options](https://github.com/klablink/pivottable/wiki/Renderers#table-rendereroptions).
 
 ```css
 .pvtTotal, .pvtTotalLabel, .pvtGrandTotal {display: none}
@@ -126,7 +126,7 @@
 
 ### <a name="pagination">Pagination in the Table Renderer
 
-**Related Issues**: [#476](https://github.com/nicolaskruchten/pivottable/issues/476), [#477](https://github.com/nicolaskruchten/pivottable/issues/477), [#286](https://github.com/nicolaskruchten/pivottable/issues/286)
+**Related Issues**: [#476](https://github.com/klablink/pivottable/issues/476), [#477](https://github.com/klablink/pivottable/issues/477), [#286](https://github.com/klablink/pivottable/issues/286)
 
 **Question**: Can I paginate the results in the built-in table renderer?
 
@@ -136,7 +136,7 @@
 
 ### Sorting in built-in Table Renderer
 
-**Related Issues**: [#48](https://github.com/nicolaskruchten/pivottable/issues/48), [#44](https://github.com/nicolaskruchten/pivottable/issues/44)
+**Related Issues**: [#48](https://github.com/klablink/pivottable/issues/48), [#44](https://github.com/klablink/pivottable/issues/44)
 
 **Question**: How can I sort the table by cell value or using my own sorting function in the built-in Table Renderer?
 
@@ -146,7 +146,7 @@
 
 ### Drilldown in built-in Table Renderer
 
-**Related Issues**: [#33](https://github.com/nicolaskruchten/pivottable/issues/33), [#45](https://github.com/nicolaskruchten/pivottable/issues/45), [#55](https://github.com/nicolaskruchten/pivottable/issues/55)
+**Related Issues**: [#33](https://github.com/klablink/pivottable/issues/33), [#45](https://github.com/klablink/pivottable/issues/45), [#55](https://github.com/klablink/pivottable/issues/55)
 
 **Question**: How can I get 'drilldown' functionality in the built-in Table Renderer so that when I click or double-click on a cell, the relevant records are somehow made visible?
 
@@ -156,7 +156,7 @@
 
 ### <a name="subtotals">Subtotals with Expand/Collapse in built-in Table Renderer
 
-**Related Issues**: [#25](https://github.com/nicolaskruchten/pivottable/issues/25), [#26](https://github.com/nicolaskruchten/pivottable/issues/26)
+**Related Issues**: [#25](https://github.com/klablink/pivottable/issues/25), [#26](https://github.com/klablink/pivottable/issues/26)
 
 **Question**: How can I display subtotals in the built-in Table Renderer?
 
@@ -204,7 +204,7 @@ Note that the third-party [NovixPivotJS](https://github.com/fbrussa/NovixPivotJS
 
 **Current answer**: It is not a stated goal of this project to support every Javascript framework directly, but rather to create a building block that is easy to integrate. The integration is your job :)
 
-Regarding specific frameworks, for React there is a successor project to this one by the same author called [react-pivottable](https://react-pivottable.js.org/) and for Angular, various community members have been successful and [have documented their efforts](https://github.com/nicolaskruchten/pivottable/issues/208).
+Regarding specific frameworks, for React there is a successor project to this one by the same author called [react-pivottable](https://react-pivottable.js.org/) and for Angular, various community members have been successful and [have documented their efforts](https://github.com/klablink/pivottable/issues/208).
 
 ---
 

@@ -1,23 +1,22 @@
 ## Getting Help
 
-If you don't find the answer you are looking for here, please [create a Github Issue](https://github.com/nicolaskruchten/pivottable/issues/new) rather than emailing the library author, as you will just be asked to create an Issue :)
+If you don't find the answer you are looking for here, please [create a Github Issue](https://github.com/klablink/pivottable/issues/new) rather than emailing the library author, as you will just be asked to create an Issue :)
 
 #### Table of Contents
 
-**[Frequently Asked Questions](https://github.com/nicolaskruchten/pivottable/wiki/Frequently-Asked-Questions)**
+**[Frequently Asked Questions](https://github.com/klablink/pivottable/wiki/Frequently-Asked-Questions)**
 
-**[Full Parameter Documentation](https://github.com/nicolaskruchten/pivottable/wiki/Parameters)**
+**[Full Parameter Documentation](https://github.com/klablink/pivottable/wiki/Parameters)**
 
-**[Input Formats](https://github.com/nicolaskruchten/pivottable/wiki/Input-Formats)**
+**[Input Formats](https://github.com/klablink/pivottable/wiki/Input-Formats)**
 
-**[Aggregators](https://github.com/nicolaskruchten/pivottable/wiki/Aggregators)**
+**[Aggregators](https://github.com/klablink/pivottable/wiki/Aggregators)**
 
-**[Renderers](https://github.com/nicolaskruchten/pivottable/wiki/Renderers)**
+**[Renderers](https://github.com/klablink/pivottable/wiki/Renderers)**
 
-**[Derived Attributes](https://github.com/nicolaskruchten/pivottable/wiki/Derived-Attributes)**
+**[Derived Attributes](https://github.com/klablink/pivottable/wiki/Derived-Attributes)**
 
-**[Localization](https://github.com/nicolaskruchten/pivottable/wiki/Localization)**
+**[Localization](https://github.com/klablink/pivottable/wiki/Localization)**
 
-**[Charting and Exporting](https://github.com/nicolaskruchten/pivottable/wiki/Optional-Extra-Renderers)**
+**[Charting and Exporting](https://github.com/klablink/pivottable/wiki/Optional-Extra-Renderers)**
 
-**[Used By](https://github.com/nicolaskruchten/pivottable/wiki/Used-By)**

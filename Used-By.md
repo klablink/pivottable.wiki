@@ -1,4 +1,4 @@
-Please [create an Issue](https://github.com/nicolaskruchten/pivottable/issues/new) to get added to this page!
+Please [create an Issue](https://github.com/klablink/pivottable/issues/new) to get added to this page!
 
 * [rpivotTable for RStudio](https://github.com/smartinsightsfromdata/rpivotTable)
 * [pivottablejs for Jupyter](https://pypi.python.org/pypi/pivottablejs)
